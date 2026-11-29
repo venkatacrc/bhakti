@@ -118,10 +118,17 @@ const qs = { active: false, items: [], pos: 0, chosen: null, results: [], scope:
 
 // ---- Script rendering ----
 
-/** Text in the reader's chosen script. [[…]] marks text that stays as written. */
-function st(text, lit = false) {
+/** A quoted sūtra followed by its Aṣṭādhyāyī number, e.g. "इको यणचि (6.1.77)". */
+const SUTRA_REF = /([\u0900-\u097F][\u0900-\u097F\u200c\u200d ]*[\u0900-\u097F])(\*\*)?\s*\((\d{1,2}\.\d\.\d{1,3})\)/g;
+
+/**
+ * Text in the reader's chosen script. [[…]] marks text that stays as written. In Telugu script,
+ * quoted sūtras also keep their Devanagari: "ఇకో యణచి (इको यणचि, 6.1.77)".
+ */
+function st(text, lit = false, sutras = true) {
     if (!text) return '';
     if (lit) return text.replace(/\[\[|\]\]/g, '');
+    if (sutras && prefs.primary === 'te') text = text.replace(SUTRA_REF, '$1$2 ([[$1]], $3)');
     return text.split(/(\[\[.*?\]\])/).map((seg) => {
         if (seg.startsWith('[[') && seg.endsWith(']]')) return seg.slice(2, -2);
         return prefs.primary === 'te' ? Lipi.devaToTelugu(seg) : seg;
@@ -371,10 +378,21 @@ const TIP_LABEL = {
 };
 
 function tipNode(b) {
+    const sutra = b.kind === 'sutra' && b.title && !b.lit && mostlySanskrit(b.title);
     return h('div', { class: 'tip ' + b.kind },
         h('div', { class: 'tip-head' }, h('span', { class: 'tip-kind' }, TIP_LABEL[b.kind] || b.kind),
-            b.title && h('span', {}, inline(st(b.title, b.lit)))),
+            b.title && h('span', {}, inline(st(b.title, b.lit, !sutra)))),
+        sutra && sutraLines(b.title),
         b.text.map((p) => h('p', {}, inline(st(p, b.lit)))));
+}
+
+/** A sūtra title always shows its Devanagari; Telugu and IAST follow the reader's settings. */
+function sutraLines(title) {
+    const deva = title.replace(/\[\[|\]\]/g, '');
+    return h('div', { class: 'sutra-lines' },
+        prefs.primary === 'te' && h('div', { class: 'sutra-deva' }, deva),
+        prefs.primary !== 'te' && prefs.secondary && h('div', { class: 'sec' }, Lipi.devaToTelugu(deva)),
+        prefs.iast && h('div', { class: 'sec iast' }, Lipi.devaToIast(deva)));
 }
 
 function saLines(lines, iast) {
@@ -816,7 +834,7 @@ function renderDrawer() {
         const n = prefs.mode === 'cards' ? cardPool().length : quizPool(null).length;
         $('#drawer-foot').textContent = `${n} ${prefs.mode === 'cards' ? 'cards' : 'questions'} selected`;
     } else {
-        body.append(h('h4', {}, 'పాఠాలు · Lessons'), course.units.map((u) => unitBox(u, (id) => openLesson(id))));
+        body.append(h('h4', {}, 'పాఠాలు · Lessons'), ...course.units.map((u) => unitBox(u, (id) => openLesson(id))));
     }
     body.append(h('h4', {}, 'More'), h('div', { class: 'panel' },
         h('button', { class: 'menu-btn', onclick: () => { closeDrawer(); openSettings(); } }, '⚙︎ Settings: script, voice, text size'),

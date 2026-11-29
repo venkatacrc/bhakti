@@ -147,6 +147,9 @@ main.scroll { overflow-y: auto; overscroll-behavior: contain; }
 
 .tip { margin: 10px 0 16px; padding: 10px 14px 4px; border-radius: 12px; border-left: 4px solid var(--muted); background: var(--card); }
 .tip .tip-head { display: flex; gap: 6px; align-items: baseline; font-weight: 700; margin-bottom: 4px; }
+.tip .tip-head > span:last-child { min-width: 0; overflow-wrap: anywhere; }
+.tip .sutra-lines { margin: -2px 0 6px; line-height: 1.45; overflow-wrap: anywhere; }
+.tip .sutra-deva { font-family: var(--deva); font-weight: 600; }
 .tip .tip-kind { font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; white-space: nowrap; }
 .tip p { margin: 0 0 8px; }
 .tip.memory { border-color: var(--purple); }

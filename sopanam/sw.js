@@ -1,6 +1,6 @@
 // Network first so a new course or app version shows up as soon as the phone is online;
 // the cache keeps everything working offline.
-const CACHE = 'sopanam-04ae0acafa';
+const CACHE = 'sopanam-9ffd0b6e87';
 const FILES = [
     './',
     'index.html',
