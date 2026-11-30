@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mukundamala - Multilingual with Meaning</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.4;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            color: #1a5276;
+            border-bottom: 2px solid #1a5276;
+            padding-bottom: 10px;
+        }
+        h2 {
+            background-color: #eaf2f8;
+            padding: 10px;
+            border-left: 5px solid #1a5276;
+            margin-top: 30px;
+        }
+        .verse-box {
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 15px;
+            margin-bottom: 15px;
+            background-color: #fff;
+            page-break-inside: avoid;
+        }
+        .scripts {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            margin-bottom: 10px;
+            border-bottom: 1px dashed #eee;
+            padding-bottom: 10px;
+        }
+        .sanskrit { font-size: 1em; color: #1a5276; font-weight: bold; }
+        .telugu   { font-size: 1em; color: #2980b9; font-weight: bold; }
+        .english  { font-style: italic; font-weight: bold; color: #2c3e50; margin-bottom: 5px; font-size: 0.95em; }
+        .word-meaning { font-size: 0.9em; color: #555; margin-bottom: 5px; }
+        .telugu-meaning { background-color: #f0f7fc; padding: 8px; border-left: 3px solid #2980b9; font-size: 0.95em; margin-bottom: 6px; }
+        .full-meaning { background-color: #f9f9f9; padding: 8px; border-left: 3px solid #27ae60; font-size: 0.9em; }
+        .author-note { text-align: center; color: #777; font-style: italic; margin-bottom: 20px; }
+        .summary { background: #f7fafc; padding: 12px 16px; border-radius: 8px; margin-bottom: 20px; font-size: 0.95em; }
+        .toc { background: #f7fafc; padding: 12px 16px; border-radius: 8px; margin-bottom: 24px; font-size: 0.95em; }
+        .toc a { color: #1a5276; margin-right: 12px; }
+        @media (max-width: 700px) {
+            .scripts { grid-template-columns: 1fr; gap: 8px; }
+        }
+        @media print {
+            body { max-width: 100%; padding: 0; }
+            .verse-box { border: 1px solid #ccc; }
+        }
+    </style>
+</head>
+<body>
+    <h1>Mukundamālā Stotram</h1>
+    <p style="text-align: center;">मुकुन्दमाला स्तोत्रम् · ముకుందమాలా స్తోత్రం — Complete in Sanskrit, Telugu, English with Meaning.</p>
+    <p class="author-note">By King Kulaśekhara Āḻvār. A dhyāna śloka and 40 verses.</p>
+    <div class="summary">
+        Kulaśekhara, a king of the Cēra country (Kerala) and one of the twelve Āḻvārs, wrote this
+        garland of verses to Mukunda — Kṛṣṇa, the giver of liberation. He asks for no wealth, heaven
+        or even release, only never to forget the Lord's feet in any birth; he calls on his mind,
+        tongue and senses to turn to Nārāyaṇa, and offers the Lord's name as the one medicine for
+        the disease of birth and death.
+    </div>
+    <div class="toc">
+        <a href="#dhyanam">Dhyāna Śloka</a>
+        <a href="#stotram">Stotram (40 Verses)</a>
+    </div>
+    <h2 id="dhyanam">Dhyāna Śloka</h2>
+    <p class="author-note">Text as in the <a href="https://vignanam.org/telugu/mukunda-mala-stotram.html" target="_blank" rel="noopener">Vignanam</a> pāṭha; other editions differ in the number and order of verses.</p>
+    <div class="verse-box">
+        <strong>Dhyāna Śloka — Salutation to Kulaśekhara</strong>
+        <div class="scripts">
+            <div class="sanskrit">घुष्यते यस्य नगरे रङ्गयात्रा दिने दिने ।<br>
+तमहं शिरसा वन्दे राजानं कुलशेखरम् ॥</div>
+            <div class="telugu">ఘుష్యతే యస్య నగరే రంగయాత్రా దినే దినే ।<br>
+తమహం శిరసా వందే రాజానం కులశేఖరమ్ ॥</div>
+        </div>
+        <div class="english">ghuṣyate yasya nagare raṅga-yātrā dine dine |<br>
+tam ahaṃ śirasā vande rājānaṃ kulaśekharam ||</div>
+        <div class="word-meaning"><strong>Words:</strong> ghuṣyate (is proclaimed), yasya (in whose), nagare (city), raṅga-yātrā (the pilgrimage to Śrīraṅgam), dine dine (day after day), tam (him), aham (I), śirasā (with my head), vande (I bow), rājānam (the king), kulaśekharam (Kulaśekhara).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఎవరి నగరంలో ప్రతిరోజూ "శ్రీరంగ యాత్ర" అని చాటింపు వినిపిస్తుందో, ఆ కులశేఖర మహారాజుకు నేను తల వంచి నమస్కరిస్తున్నాను.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> I bow my head to King Kulaśekhara, in whose city the pilgrimage to Śrīraṅgam was proclaimed day after day.</div>
+    </div>
+    <h2 id="stotram">Stotram — The Forty Verses</h2>
+    <div class="verse-box">
+        <strong>Verse 1 — Let me call Your names at every step</strong>
+        <div class="scripts">
+            <div class="sanskrit">श्रीवल्लभेति वरदेति दयापरेति भक्तप्रियेति भवलुण्ठनकोविदेति ।<br>
+नाथेति नागशयनेति जगन्निवासेत्यालापनं प्रतिपदं कुरु मे मुकुन्द ॥ १॥</div>
+            <div class="telugu">శ్రీవల్లభేతి వరదేతి దయాపరేతి భక్తప్రియేతి భవలుంఠనకోవిదేతి ।<br>
+నాథేతి నాగశయనేతి జగన్నివాసేత్యాలాపనం ప్రతిపదం కురు మే ముకుంద ॥ 1 ॥</div>
+        </div>
+        <div class="english">śrī-vallabheti varadeti dayā-pareti bhakta-priyeti bhava-luṇṭhana-kovideti |<br>
+nātheti nāga-śayaneti jagan-nivāsety ālāpanaṃ prati-padaṃ kuru me mukunda || 1 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> śrī-vallabha (beloved of Lakṣmī), iti (thus), varada (giver of boons), dayā-para (full of compassion), bhakta-priya (dear to devotees), bhava-luṇṭhana-kovida (expert at plundering worldly bondage), nātha (Lord), nāga-śayana (who reclines on the serpent), jagan-nivāsa (abode of the world), ālāpanam (calling out), prati-padam (at every step), kuru (make), me (for me), mukunda (O Mukunda, giver of liberation).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఓ ముకుందా! "శ్రీవల్లభా, వరదా, దయాపరా, భక్తప్రియా, సంసార బంధాన్ని దోచుకోవడంలో నేర్పరీ, నాథా, శేషశాయీ, జగన్నివాసా" అని అడుగడుగునా నిన్ను పిలిచేలా నన్ను అనుగ్రహించు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O Mukunda, let me call out at every step: "Beloved of Śrī, Giver of boons, Compassionate one, Dear to devotees, Expert at plundering worldly bondage, Lord, Reclining on the serpent, Abode of the world."</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 2 — Victory to Mukunda</strong>
+        <div class="scripts">
+            <div class="sanskrit">जयतु जयतु देवो देवकीनन्दनोऽयं<br>
+जयतु जयतु कृष्णो वृष्णिवंशप्रदीपः ।<br>
+जयतु जयतु मेघश्यामलः कोमलाङ्गो<br>
+जयतु जयतु पृथ्वीभारनाशो मुकुन्दः ॥ २॥</div>
+            <div class="telugu">జయతు జయతు దేవో దేవకీనందనోఽయం<br>
+జయతు జయతు కృష్ణో వృష్ణివంశప్రదీపః ।<br>
+జయతు జయతు మేఘశ్యామలః కోమలాంగో<br>
+జయతు జయతు పృథ్వీభారనాశో ముకుందః ॥ 2 ॥</div>
+        </div>
+        <div class="english">jayatu jayatu devo devakī-nandano ’yaṃ<br>
+jayatu jayatu kṛṣṇo vṛṣṇi-vaṃśa-pradīpaḥ |<br>
+jayatu jayatu megha-śyāmalaḥ komalāṅgo<br>
+jayatu jayatu pṛthvī-bhāra-nāśo mukundaḥ || 2 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> jayatu (may He be victorious), devaḥ (the Lord), devakī-nandanaḥ (son of Devakī), ayam (this), kṛṣṇaḥ (Kṛṣṇa), vṛṣṇi-vaṃśa-pradīpaḥ (lamp of the Vṛṣṇi clan), megha-śyāmalaḥ (dark like a rain cloud), komala-aṅgaḥ (of tender limbs), pṛthvī-bhāra-nāśaḥ (remover of the earth's burden), mukundaḥ (Mukunda).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> దేవకీ నందనుడైన ఈ దేవునికి జయం, జయం! వృష్ణి వంశానికి దీపమైన కృష్ణునికి జయం, జయం! మేఘంలా నల్లని, మృదువైన శరీరం గలవానికి జయం, జయం! భూమి భారాన్ని తొలగించే ముకుందునికి జయం, జయం!</div>
+        <div class="full-meaning"><strong>Meaning:</strong> Victory, victory to this Lord, the son of Devakī! Victory, victory to Kṛṣṇa, the lamp of the Vṛṣṇi clan! Victory, victory to the tender-limbed one, dark as a rain cloud! Victory, victory to Mukunda, who removes the burden of the earth!</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 3 — The one boon I ask</strong>
+        <div class="scripts">
+            <div class="sanskrit">मुकुन्द मूर्ध्ना प्रणिपत्य याचे भवन्तमेकान्तमियन्तमर्थम् ।<br>
+अविस्मृतिस्त्वच्चरणारविन्दे भवे भवे मेऽस्तु भवत्प्रसादात् ॥ ३॥</div>
+            <div class="telugu">ముకుంద మూర్ధ్నా ప్రణిపత్య యాచే భవంతమేకాంతమియంతమర్థమ్ ।<br>
+అవిస్మృతిస్త్వచ్చరణారవిందే భవే భవే మేఽస్తు భవత్ప్రసాదాత్ ॥ 3 ॥</div>
+        </div>
+        <div class="english">mukunda mūrdhnā praṇipatya yāce bhavantam ekāntam iyantam artham |<br>
+avismṛtis tvac-caraṇāravinde bhave bhave me ’stu bhavat-prasādāt || 3 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> mūrdhnā (with my head), praṇipatya (bowing down), yāce (I beg), bhavantam (of You), ekāntam (solely), iyantam artham (just this much), avismṛtiḥ (non-forgetting), tvat-caraṇa-aravinde (of Your lotus feet), bhave bhave (in birth after birth), me (for me), astu (may there be), bhavat-prasādāt (by Your grace).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ముకుందా! తల వంచి నమస్కరించి నిన్ను ఈ ఒక్కటే కోరుతున్నాను — నీ దయ వల్ల ప్రతి జన్మలోనూ నీ పాదపద్మాలను నేను మరచిపోకుండా ఉండాలి.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O Mukunda, bowing my head, I beg of You only this much: by Your grace, may I never forget Your lotus feet, in birth after birth.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 4 — Not for heaven or freedom from hell</strong>
+        <div class="scripts">
+            <div class="sanskrit">नाहं वन्दे तव चरणयोर्द्वन्द्वमद्वन्द्वहेतोः<br>
+कुम्भीपाकं गुरुमपि हरे नारकं नापनेतुम् ।<br>
+रम्यारामामृदुतनुलता नन्दने नापि रन्तुं<br>
+भावे भावे हृदयभवने भावयेयं भवन्तम् ॥ ४॥</div>
+            <div class="telugu">నాహం వందే తవ చరణయోర్ద్వంద్వమద్వంద్వహేతోః<br>
+కుంభీపాకం గురుమపి హరే నారకం నాపనేతుమ్ ।<br>
+రమ్యారామామృదుతనులతా నందనే నాపి రంతుం<br>
+భావే భావే హృదయభవనే భావయేయం భవంతమ్ ॥ 4 ॥</div>
+        </div>
+        <div class="english">nāhaṃ vande tava caraṇayor dvandvam advandva-hetoḥ<br>
+kumbhīpākaṃ gurum api hare nārakaṃ nāpanetum |<br>
+ramyā-rāmā-mṛdu-tanu-latā nandane nāpi rantuṃ<br>
+bhāve bhāve hṛdaya-bhavane bhāvayeyaṃ bhavantam || 4 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> na (not), aham (I), vande (worship), tava (Your), caraṇayoḥ dvandvam (pair of feet), advandva-hetoḥ (for freedom from the pairs of opposites), kumbhīpākam (the hell Kumbhīpāka), gurum (terrible), api (even), hare (O Hari), nārakam (hellish), apanetum (to escape), ramyā-rāmā-mṛdu-tanu-latā (lovely women with tender creeper-like bodies), nandane (in the Nandana garden of heaven), rantum (to enjoy), bhāve bhāve (in every state of being), hṛdaya-bhavane (in the mansion of my heart), bhāvayeyam (may I contemplate), bhavantam (You).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> హరీ! ద్వంద్వాల నుండి విముక్తి కోసం గానీ, భయంకరమైన కుంభీపాక నరకాన్ని తప్పించుకోవడానికి గానీ, స్వర్గంలోని నందనవనంలో అందమైన స్త్రీలతో సుఖించడానికి గానీ నేను నీ పాదాలకు నమస్కరించడం లేదు. ప్రతి జన్మలోనూ నా హృదయ మందిరంలో నిన్నే ధ్యానించాలని మాత్రమే కోరుతున్నాను.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O Hari, I do not worship Your feet to be free of the pairs of opposites, nor to escape the terrible hell Kumbhīpāka, nor to enjoy lovely women of tender, creeper-like form in the Nandana garden. I worship them only so that, in every state of being, I may contemplate You in the mansion of my heart.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 5 — Unwavering devotion in every birth</strong>
+        <div class="scripts">
+            <div class="sanskrit">नास्था धर्मे न वसुनिचये नैव कामोपभोगे<br>
+यद्यद्भव्यं भवतु भगवन् पूर्वकर्मानुरूपम् ।<br>
+एतत्प्रार्थ्यं मम बहुमतं जन्मजन्मान्तरेऽपि<br>
+त्वत्पादाम्भोरुहयुगगता निश्चला भक्तिरस्तु ॥ ५॥</div>
+            <div class="telugu">నాస్థా ధర్మే న వసునిచయే నైవ కామోపభోగే<br>
+యద్యద్భవ్యం భవతు భగవన్ పూర్వకర్మానురూపమ్ ।<br>
+ఏతత్ప్రార్థ్యం మమ బహుమతం జన్మజన్మాంతరేఽపి<br>
+త్వత్పాదాంభోరుహయుగగతా నిశ్చలా భక్తిరస్తు ॥ 5 ॥</div>
+        </div>
+        <div class="english">nāsthā dharme na vasu-nicaye naiva kāmopabhoge<br>
+yad yad bhavyaṃ bhavatu bhagavan pūrva-karmānurūpam |<br>
+etat prārthyaṃ mama bahu-mataṃ janma-janmāntare ’pi<br>
+tvat-pādāmbhoruha-yuga-gatā niścalā bhaktir astu || 5 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> na āsthā (no interest), dharme (in religious merit), vasu-nicaye (in heaps of wealth), na eva (nor indeed), kāma-upabhoge (in enjoying desires), yad yad bhavyam (whatever is to be), bhavatu (let it be), bhagavan (O Lord), pūrva-karma-anurūpam (according to my past deeds), etat (this), prārthyam (to be prayed for), mama (my), bahu-matam (most valued), janma-janma-antare (in birth after birth), tvat-pāda-ambhoruha-yuga-gatā (fixed on Your two lotus feet), niścalā (unwavering), bhaktiḥ (devotion), astu (may there be).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> భగవాన్! నాకు ధర్మం మీద గానీ, సంపదల కుప్పల మీద గానీ, భోగాల మీద గానీ ఆసక్తి లేదు. నా పూర్వ కర్మలను బట్టి ఏది జరగాలో అది జరగనీ. నేను గొప్పగా కోరుకునేది ఒక్కటే — జన్మజన్మలకూ నీ పాదపద్మాల మీద చెదరని భక్తి ఉండాలి.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O Lord, I have no interest in merit, in heaps of wealth, or in enjoying pleasures. Let whatever must happen happen, according to my past deeds. This alone is my cherished prayer: in birth after birth, may I have unwavering devotion fixed on Your two lotus feet.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 6 — Heaven, earth or hell, I will think of Your feet</strong>
+        <div class="scripts">
+            <div class="sanskrit">दिवि वा भुवि वा ममास्तु वासो नरके वा नरकान्तक प्रकामम् ।<br>
+अवधीरित शारदारविन्दौ चरणौ ते मरणेऽपि चिन्तयामि ॥ ६॥</div>
+            <div class="telugu">దివి వా భువి వా మమాస్తు వాసో నరకే వా నరకాంతక ప్రకామమ్ ।<br>
+అవధీరిత శారదారవిందౌ చరణౌ తే మరణేఽపి చింతయామి ॥ 6 ॥</div>
+        </div>
+        <div class="english">divi vā bhuvi vā mamāstu vāso narake vā narakāntaka prakāmam |<br>
+avadhīrita-śāradāravindau caraṇau te maraṇe ’pi cintayāmi || 6 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> divi (in heaven), vā (or), bhuvi (on earth), mama (my), astu (let there be), vāsaḥ (dwelling), narake (in hell), narakāntaka (O slayer of Naraka), prakāmam (as You please), avadhīrita-śārada-aravindau (that put the autumn lotuses to shame), caraṇau (feet), te (Your), maraṇe (at death), api (even), cintayāmi (I shall think of).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> నరకాసురుని సంహరించినవాడా! నేను స్వర్గంలో ఉన్నా, భూమి మీద ఉన్నా, నరకంలో ఉన్నా — నీ ఇష్టం. శరత్కాలపు పద్మాలను మించిన నీ పాదాలను మరణ సమయంలో కూడా నేను స్మరిస్తూనే ఉంటాను.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O slayer of Naraka, let me dwell in heaven, on earth, or in hell, as You please. Even at death I will think of Your feet, which put the autumn lotuses to shame.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 7 — Let my mind enter Your lotus feet now</strong>
+        <div class="scripts">
+            <div class="sanskrit">कृष्ण त्वदीय पदपङ्कजपञ्जरान्तमद्यैव मे विशतु मानसराजहंसः ।<br>
+प्राणप्रयाणसमये कफवातपित्तैः कण्ठावरोधनविधौ स्मरणं कुतस्ते ॥ ७॥</div>
+            <div class="telugu">కృష్ణ త్వదీయ పదపంకజపంజరాంతమద్యైవ మే విశతు మానసరాజహంసః ।<br>
+ప్రాణప్రయాణసమయే కఫవాతపిత్తైః కంఠావరోధనవిధౌ స్మరణం కుతస్తే ॥ 7 ॥</div>
+        </div>
+        <div class="english">kṛṣṇa tvadīya-pada-paṅkaja-pañjarāntam adyaiva me viśatu mānasa-rāja-haṃsaḥ |<br>
+prāṇa-prayāṇa-samaye kapha-vāta-pittaiḥ kaṇṭhāvarodhana-vidhau smaraṇaṃ kutas te || 7 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> tvadīya-pada-paṅkaja-pañjara-antam (into the cage of Your lotus feet), adya eva (this very day), me (my), viśatu (may it enter), mānasa-rāja-haṃsaḥ (the royal swan of my mind), prāṇa-prayāṇa-samaye (at the time the life-breath departs), kapha-vāta-pittaiḥ (by phlegm, wind and bile), kaṇṭha-avarodhana-vidhau (when the throat is choked), smaraṇam (remembrance), kutaḥ (how can there be), te (of You).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> కృష్ణా! నా మనస్సు అనే రాజహంస ఈ రోజే నీ పాదపద్మాల పంజరంలోకి ప్రవేశించాలి. ప్రాణం పోయే సమయంలో కఫ, వాత, పిత్తాలతో గొంతు పూడుకుపోయినప్పుడు నిన్ను స్మరించడం ఎలా సాధ్యం?</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O Kṛṣṇa, may the royal swan of my mind enter the cage of Your lotus feet this very day. When life is departing and the throat is choked with phlegm, wind and bile, how will I be able to remember You?</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 8 — I think only of Hari</strong>
+        <div class="scripts">
+            <div class="sanskrit">चिन्तयामि हरिमेव सन्ततं मन्दमन्द हसिताननाम्बुजं ।<br>
+नन्दगोपतनयं परात्परं नारदादिमुनिबृन्दवन्दितम् ॥ ८॥</div>
+            <div class="telugu">చింతయామి హరిమేవ సంతతం మందమంద హసితాననాంబుజం ।<br>
+నందగోపతనయం పరాత్పరం నారదాదిమునిబృందవందితమ్ ॥ 8 ॥</div>
+        </div>
+        <div class="english">cintayāmi harim eva santataṃ manda-manda-hasitānanāmbujaṃ |<br>
+nanda-gopa-tanayaṃ parāt-paraṃ nāradādi-muni-bṛnda-vanditam || 8 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> cintayāmi (I think of), harim (Hari), eva (only), santatam (always), manda-manda-hasita-ānana-ambujam (whose lotus face smiles gently), nanda-gopa-tanayam (son of the cowherd Nanda), parāt-param (higher than the highest), nārada-ādi-muni-bṛnda-vanditam (worshipped by hosts of sages led by Nārada).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> చిరునవ్వుతో వికసించిన ముఖపద్మం గలవాడు, నందగోపుని కుమారుడు, పరాత్పరుడు, నారదుడు మొదలైన మునిగణాలు నమస్కరించేవాడు అయిన హరినే నేను ఎల్లప్పుడూ ధ్యానిస్తాను.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> I always think only of Hari — whose lotus face smiles gently, the son of the cowherd Nanda, higher than the highest, worshipped by the hosts of sages led by Nārada.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 9 — Bathing in the lake that is Hari</strong>
+        <div class="scripts">
+            <div class="sanskrit">करचरणसरोजे कान्तिमन्नेत्रमीने<br>
+श्रममुषि भुजवीचिव्याकुलेऽगाधमार्गे ।<br>
+हरिसरसि विगाह्यापीय तेजोजलौघं<br>
+भवमरुपरिखिन्नः खेदमद्य त्यजामि ॥ ९॥</div>
+            <div class="telugu">కరచరణసరోజే కాంతిమన్నేత్రమీనే<br>
+శ్రమముషి భుజవీచివ్యాకులేఽగాధమార్గే ।<br>
+హరిసరసి విగాహ్యాపీయ తేజోజలౌఘం<br>
+భవమరుపరిఖిన్నః ఖేదమద్య త్యజామి ॥ 9 ॥</div>
+        </div>
+        <div class="english">kara-caraṇa-saroje kāntiman-netra-mīne<br>
+śrama-muṣi bhuja-vīci-vyākule ’gādha-mārge |<br>
+hari-sarasi vigāhyāpīya tejo-jalaughaṃ<br>
+bhava-maru-parikhinnaḥ khedam adya tyajāmi || 9 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> kara-caraṇa-saroje (whose lotuses are His hands and feet), kāntimat-netra-mīne (whose fish are His shining eyes), śrama-muṣi (that steals away weariness), bhuja-vīci-vyākule (rippling with the waves of His arms), agādha-mārge (fathomless), hari-sarasi (in the lake that is Hari), vigāhya (plunging in), āpīya (drinking deeply), tejo-jala-ogham (the flood of radiant water), bhava-maru-parikhinnaḥ (wearied by the desert of worldly life), khedam (distress), adya (today), tyajāmi (I cast off).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> చేతులు, పాదాలే పద్మాలుగా, కాంతివంతమైన కన్నులే చేపలుగా, భుజాలే అలలుగా ఉన్న, అలసటను పోగొట్టే, అగాధమైన హరి అనే సరస్సులో మునిగి, ఆ తేజస్సు అనే నీటిని తనివితీరా తాగి, సంసారమనే ఎడారిలో అలసిపోయిన నేను ఈ రోజు నా బాధను విడిచిపెడుతున్నాను.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> Wearied by the desert of worldly life, today I cast off my distress by plunging into the lake that is Hari — whose lotuses are His hands and feet, whose fish are His shining eyes, rippling with the waves of His arms, fathomless, stealing away all weariness — and drinking deeply of its flood of radiance.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 10 — Nothing sweeter than remembering Hari</strong>
+        <div class="scripts">
+            <div class="sanskrit">सरसिजनयने सशङ्खचक्रे मुरभिदि मा विरम स्वचित्त रन्तुम् ।<br>
+सुखतरमपरं न जातु जाने हरिचरणस्मरणामृतेन तुल्यम् ॥ १०॥</div>
+            <div class="telugu">సరసిజనయనే సశంఖచక్రే మురభిది మా విరమ స్వచిత్త రంతుమ్ ।<br>
+సుఖతరమపరం న జాతు జానే హరిచరణస్మరణామృతేన తుల్యమ్ ॥ 10 ॥</div>
+        </div>
+        <div class="english">sarasija-nayane sa-śaṅkha-cakre murabhidi mā virama sva-citta rantum |<br>
+sukhataram aparaṃ na jātu jāne hari-caraṇa-smaraṇāmṛtena tulyam || 10 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> sarasija-nayane (in the lotus-eyed one), sa-śaṅkha-cakre (who bears the conch and discus), murabhidi (in the slayer of Mura), mā virama (do not cease), sva-citta (O my mind), rantum (to delight), sukhataram (more blissful), aparam (other), na jātu jāne (I never know), hari-caraṇa-smaraṇa-amṛtena (with the nectar of remembering Hari's feet), tulyam (equal).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఓ నా మనసా! శంఖచక్రాలు ధరించిన, పద్మాల వంటి కన్నులు గల మురారిలో ఆనందించడం ఆపకు. హరి పాదాలను స్మరించే అమృతంతో సమానమైన మరొక గొప్ప సుఖం ఏదీ నాకు తెలియదు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O my mind, never cease delighting in the lotus-eyed slayer of Mura who bears the conch and discus. I know of no greater happiness equal to the nectar of remembering Hari's feet.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 11 — Fear not, O mind; Śrīdhara is our master</strong>
+        <div class="scripts">
+            <div class="sanskrit">मा भीर्मन्दमनो विचिन्त्य बहुधा यामीश्चिरं यातनाः<br>
+नामी नः प्रभवन्ति पापरिपवः स्वामी ननु श्रीधरः ।<br>
+आलस्यं व्यपनीय भक्तिसुलभं ध्यायस्व नारायणं<br>
+लोकस्य व्यसनापनोदनकरो दासस्य किं न क्षमः ॥ ११॥</div>
+            <div class="telugu">మా భీర్మందమనో విచింత్య బహుధా యామీశ్చిరం యాతనాః<br>
+నామీ నః ప్రభవంతి పాపరిపవః స్వామీ నను శ్రీధరః ।<br>
+ఆలస్యం వ్యపనీయ భక్తిసులభం ధ్యాయస్వ నారాయణం<br>
+లోకస్య వ్యసనాపనోదనకరో దాసస్య కిం న క్షమః ॥ 11 ॥</div>
+        </div>
+        <div class="english">mā bhīr manda-mano vicintya bahudhā yāmīś ciraṃ yātanāḥ<br>
+nāmī naḥ prabhavanti pāpa-ripavaḥ svāmī nanu śrīdharaḥ |<br>
+ālasyaṃ vyapanīya bhakti-sulabhaṃ dhyāyasva nārāyaṇaṃ<br>
+lokasya vyasanāpanodana-karo dāsasya kiṃ na kṣamaḥ || 11 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> mā bhīḥ (do not fear), manda-manaḥ (O dull mind), vicintya (thinking of), bahudhā (in many ways), yāmīḥ (of Yama), ciram (long), yātanāḥ (torments), na amī (these do not), naḥ (over us), prabhavanti (have power), pāpa-ripavaḥ (the enemies, our sins), svāmī (master), nanu (surely), śrīdharaḥ (Śrīdhara, bearer of Lakṣmī), ālasyam (laziness), vyapanīya (casting off), bhakti-sulabham (easily reached by devotion), dhyāyasva (meditate on), nārāyaṇam (Nārāyaṇa), lokasya (of the world), vyasana-apanodana-karaḥ (who removes the sufferings), dāsasya (for His servant), kim na kṣamaḥ (is He not able).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఓ మందబుద్ధి గల మనసా! యముడు పెట్టే దీర్ఘమైన యాతనల గురించి పదే పదే ఆలోచించి భయపడకు. పాపాలనే ఈ శత్రువులు మన మీద ప్రభావం చూపలేవు — శ్రీధరుడే మన స్వామి కదా! సోమరితనం వదిలి, భక్తితో సులభంగా లభించే నారాయణుని ధ్యానించు. లోకమంతటి కష్టాలను తొలగించేవాడు తన దాసుని కష్టం తీర్చలేడా?</div>
+        <div class="full-meaning"><strong>Meaning:</strong> Do not fear, O dull mind, brooding again and again on Yama's long torments. These enemies, our sins, have no power over us — surely Śrīdhara is our master. Cast off laziness and meditate on Nārāyaṇa, who is easily reached through devotion. He who removes the sufferings of the whole world — can He not help His own servant?</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 12 — Viṣṇu, the boat across the ocean of birth</strong>
+        <div class="scripts">
+            <div class="sanskrit">भवजलधिगतानां द्वन्द्ववाताहतानां<br>
+सुतदुहितृकलत्रत्राणभारार्दितानाम् ।<br>
+विषमविषयतोये मज्जतामप्लवानां<br>
+भवतु शरणमेको विष्णुपोतो नराणाम् ॥ १२॥</div>
+            <div class="telugu">భవజలధిగతానాం ద్వంద్వవాతాహతానాం<br>
+సుతదుహితృకళత్రత్రాణభారార్దితానామ్ ।<br>
+విషమవిషయతోయే మజ్జతామప్లవానాం<br>
+భవతు శరణమేకో విష్ణుపోతో నరాణామ్ ॥ 12 ॥</div>
+        </div>
+        <div class="english">bhava-jaladhi-gatānāṃ dvandva-vātāhatānāṃ<br>
+suta-duhitṛ-kalatra-trāṇa-bhārārditānām |<br>
+viṣama-viṣaya-toye majjatām aplavānāṃ<br>
+bhavatu śaraṇam eko viṣṇu-poto narāṇām || 12 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> bhava-jaladhi-gatānām (who are in the ocean of worldly life), dvandva-vāta-āhatānām (battered by the winds of opposites), suta-duhitṛ-kalatra-trāṇa-bhāra-arditānām (oppressed by the burden of protecting sons, daughters and wife), viṣama-viṣaya-toye (in the treacherous waters of sense objects), majjatām (who are drowning), aplavānām (without a raft), bhavatu (may be), śaraṇam (refuge), ekaḥ (the one), viṣṇu-potaḥ (the ship that is Viṣṇu), narāṇām (for people).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> సంసార సముద్రంలో పడి, సుఖదుఃఖాలనే ద్వంద్వాల గాలులకు కొట్టుకుపోతూ, కొడుకులు, కూతుళ్ళు, భార్యను కాపాడే భారంతో బాధపడుతూ, విషయాలనే భయంకరమైన నీటిలో తెప్ప లేక మునిగిపోతున్న మనుషులకు విష్ణువు అనే ఓడ ఒక్కటే శరణు కావాలి.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> For people adrift in the ocean of worldly life, battered by the winds of the opposites, oppressed by the burden of protecting sons, daughters and wife, drowning without a raft in the treacherous waters of sense objects — may the ship that is Viṣṇu be their one refuge.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 13 — Devotion will surely carry you across</strong>
+        <div class="scripts">
+            <div class="sanskrit">भवजलधिमगाधं दुस्तरं निस्तरेयं<br>
+कथमहमिति चेतो मा स्म गाः कातरत्वम् ।<br>
+सरसिजदृशि देवे तावकी भक्तिरेका<br>
+नरकभिदि निषण्णा तारयिष्यत्यवश्यम् ॥ १३॥</div>
+            <div class="telugu">భవజలధిమగాధం దుస్తరం నిస్తరేయం<br>
+కథమహమితి చేతో మా స్మ గాః కాతరత్వమ్ ।<br>
+సరసిజదృశి దేవే తావకీ భక్తిరేకా<br>
+నరకభిది నిషణ్ణా తారయిష్యత్యవశ్యమ్ ॥ 13 ॥</div>
+        </div>
+        <div class="english">bhava-jaladhim agādhaṃ dustaraṃ nistareyaṃ<br>
+katham aham iti ceto mā sma gāḥ kātaratvam |<br>
+sarasija-dṛśi deve tāvakī bhaktir ekā<br>
+naraka-bhidi niṣaṇṇā tārayiṣyaty avaśyam || 13 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> bhava-jaladhim (the ocean of worldly life), agādham (fathomless), dustaram (hard to cross), nistareyam (could I cross), katham (how), aham (I), iti (thus thinking), cetaḥ (O mind), mā sma gāḥ (do not fall into), kātaratvam (despair), sarasija-dṛśi (in the lotus-eyed), deve (Lord), tāvakī (your), bhaktiḥ (devotion), ekā (alone), naraka-bhidi (in the slayer of Naraka), niṣaṇṇā (fixed), tārayiṣyati (will carry you across), avaśyam (surely).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఓ మనసా! "అగాధమైన, దాటలేని ఈ సంసార సముద్రాన్ని నేను ఎలా దాటగలను?" అని దిగులు పడకు. పద్మనేత్రుడు, నరకాసుర సంహారి అయిన దేవుని మీద నిలిచిన నీ భక్తి ఒక్కటే నిన్ను తప్పకుండా దాటిస్తుంది.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O mind, do not fall into despair thinking, "How can I cross this fathomless ocean of worldly life, so hard to cross?" Your devotion alone, fixed on the lotus-eyed Lord, the slayer of Naraka, will surely carry you across.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 14 — Grant me the boat of devotion</strong>
+        <div class="scripts">
+            <div class="sanskrit">तृष्णातोये मदनपवनोद्धूत मोहोर्मिमाले<br>
+दारावर्ते तनयसहजग्राहसङ्घाकुले च ।<br>
+संसाराख्ये महति जलधौ मज्जतां नस्त्रिधामन्<br>
+पादाम्भोजे वरद भवतो भक्तिनावं प्रयच्छ ॥ १४॥</div>
+            <div class="telugu">తృష్ణాతోయే మదనపవనోద్ధూత మోహోర్మిమాలే<br>
+దారావర్తే తనయసహజగ్రాహసంఘాకులే చ ।<br>
+సంసారాఖ్యే మహతి జలధౌ మజ్జతాం నస్త్రిధామన్<br>
+పాదాంభోజే వరద భవతో భక్తినావం ప్రయచ్ఛ ॥ 14 ॥</div>
+        </div>
+        <div class="english">tṛṣṇā-toye madana-pavanoddhūta-mohormi-māle<br>
+dārāvarte tanaya-sahaja-grāha-saṅghākule ca |<br>
+saṃsārākhye mahati jaladhau majjatāṃ nas tridhāman<br>
+pādāmbhoje varada bhavato bhakti-nāvaṃ prayaccha || 14 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> tṛṣṇā-toye (whose water is craving), madana-pavana-uddhūta-moha-ūrmi-māle (with rows of waves of delusion stirred up by the wind of desire), dāra-āvarte (whose whirlpool is one's wife), tanaya-sahaja-grāha-saṅgha-ākule (teeming with crocodiles, children and kin), ca (and), saṃsāra-ākhye (called saṃsāra), mahati (in the great), jaladhau (ocean), majjatām (who are drowning), naḥ (to us), tridhāman (O Lord of the three abodes), pāda-ambhoje (at Your lotus feet), varada (O giver of boons), bhavataḥ (Your), bhakti-nāvam (the boat of devotion), prayaccha (grant).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఆశలే నీరుగా, కామమనే గాలికి లేచిన మోహమనే అలల వరుసలతో, భార్య అనే సుడిగుండంతో, పిల్లలు, బంధువులు అనే మొసళ్ళ గుంపులతో నిండిన సంసారమనే మహా సముద్రంలో మునిగిపోతున్న మాకు — ఓ వరదా, త్రిధామా! నీ పాదపద్మాల మీద భక్తి అనే పడవను ప్రసాదించు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O Giver of boons, Lord of the three abodes: we are drowning in the great ocean called saṃsāra, whose water is craving, whose waves of delusion are whipped up by the wind of desire, whose whirlpool is one's wife, and which teems with crocodiles — children and kin. Grant us the boat of devotion to Your lotus feet.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 15 — Let me never be without Your worship</strong>
+        <div class="scripts">
+            <div class="sanskrit">माद्राक्षं क्षीणपुण्यान् क्षणमपि भवतो भक्तिहीनान्पदाब्जे<br>
+माश्रौषं श्राव्यबन्धं तव चरितमपास्यान्यदाख्यानजातम् ।<br>
+मास्मार्षं माधव त्वामपि भुवनपते चेतसापह्नुवानान्<br>
+माभूवं त्वत्सपर्याव्यतिकररहितो जन्मजन्मान्तरेऽपि ॥ १५॥</div>
+            <div class="telugu">మాద్రాక్షం క్షీణపుణ్యాన్ క్షణమపి భవతో భక్తిహీనాన్పదాబ్జే<br>
+మాశ్రౌషం శ్రావ్యబంధం తవ చరితమపాస్యాన్యదాఖ్యానజాతమ్ ।<br>
+మాస్మార్షం మాధవ త్వామపి భువనపతే చేతసాపహ్నువానాన్<br>
+మాభూవం త్వత్సపర్యావ్యతికరరహితో జన్మజన్మాంతరేఽపి ॥ 15 ॥</div>
+        </div>
+        <div class="english">mā drākṣaṃ kṣīṇa-puṇyān kṣaṇam api bhavato bhakti-hīnān padābje<br>
+mā śrauṣaṃ śrāvya-bandhaṃ tava caritam apāsyānyad ākhyāna-jātam |<br>
+mā smārṣaṃ mādhava tvām api bhuvana-pate cetasāpahnuvānān<br>
+mā bhūvaṃ tvat-saparyā-vyatikara-rahito janma-janmāntare ’pi || 15 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> mā drākṣam (may I not see), kṣīṇa-puṇyān (those of exhausted merit), kṣaṇam api (even for a moment), bhavataḥ (Your), bhakti-hīnān (devoid of devotion), pada-abje (to the lotus feet), mā śrauṣam (may I not hear), śrāvya-bandham (worth hearing in its composition), tava (Your), caritam (story), apāsya (setting aside), anyat (other), ākhyāna-jātam (collection of tales), mā smārṣam (may I not think of), mādhava (O Mādhava), tvām (You), bhuvana-pate (O Lord of the worlds), cetasā (in their minds), apahnuvānān (those who deny), mā bhūvam (may I not be), tvat-saparyā-vyatikara-rahitaḥ (without contact with Your worship), janma-janma-antare (in birth after birth), api (even).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> నీ పాదపద్మాల మీద భక్తి లేని పుణ్యహీనులను క్షణమైనా చూడకుండా ఉండాలి. వినదగిన నీ చరిత్రను వదిలి వేరే కథలను వినకుండా ఉండాలి. ఓ మాధవా, లోకనాథా! మనసులో నిన్ను కాదనేవారిని తలచుకోకుండా ఉండాలి. జన్మజన్మలకూ నీ సేవ లేకుండా నేను ఉండకూడదు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> May I never see, even for a moment, those of exhausted merit who lack devotion to Your lotus feet. May I never set aside Your story, so worth hearing, to listen to other tales. O Mādhava, Lord of the worlds, may I never think of those who deny You in their minds. May I never, in birth after birth, be without Your worship.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 16 — Let every sense serve Kṛṣṇa</strong>
+        <div class="scripts">
+            <div class="sanskrit">जिह्वे कीर्तय केशवं मुररिपुं चेतो भज श्रीधरं<br>
+पाणिद्वन्द्व समर्चयाच्युतकथाः श्रोत्रद्वय त्वं शृणु ।<br>
+कृष्णं लोकय लोचनद्वय हरेर्गच्छाङ्घ्रियुग्मालयं<br>
+जिघ्र घ्राण मुकुन्दपादतुलसीं मूर्धन्नमाधोक्षजम् ॥ १६॥</div>
+            <div class="telugu">జిహ్వే కీర్తయ కేశవం మురరిపుం చేతో భజ శ్రీధరం<br>
+పాణిద్వంద్వ సమర్చయాచ్యుతకథాః శ్రోత్రద్వయ త్వం శృణు ।<br>
+కృష్ణం లోకయ లోచనద్వయ హరేర్గచ్ఛాంఘ్రియుగ్మాలయం<br>
+జిఘ్ర ఘ్రాణ ముకుందపాదతులసీం మూర్ధన్నమాధోక్షజమ్ ॥ 16 ॥</div>
+        </div>
+        <div class="english">jihve kīrtaya keśavaṃ mura-ripuṃ ceto bhaja śrīdharaṃ<br>
+pāṇi-dvandva samarcayācyuta-kathāḥ śrotra-dvaya tvaṃ śṛṇu |<br>
+kṛṣṇaṃ lokaya locana-dvaya harer gacchāṅghri-yugmālayaṃ<br>
+jighra ghrāṇa mukunda-pāda-tulasīṃ mūrdhan namādhokṣajam || 16 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> jihve (O tongue), kīrtaya (praise), keśavam (Keśava), mura-ripum (the foe of Mura), cetaḥ (O mind), bhaja (worship), śrīdharam (Śrīdhara), pāṇi-dvandva (O pair of hands), samarcaya (worship), acyuta-kathāḥ (the stories of Acyuta), śrotra-dvaya (O pair of ears), tvam (you), śṛṇu (hear), kṛṣṇam (Kṛṣṇa), lokaya (behold), locana-dvaya (O pair of eyes), hareḥ (of Hari), gaccha (go), aṅghri-yugma (O pair of feet), ālayam (to the temple), jighra (smell), ghrāṇa (O nose), mukunda-pāda-tulasīm (the tulasī at Mukunda's feet), mūrdhan (O head), nama (bow), adhokṣajam (to Adhokṣaja).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఓ నాలుకా! మురారి అయిన కేశవుని కీర్తించు. ఓ మనసా! శ్రీధరుని భజించు. ఓ చేతులారా! పూజ చేయండి. ఓ చెవులారా! అచ్యుతుని కథలను వినండి. ఓ కన్నులారా! కృష్ణుని చూడండి. ఓ పాదాలారా! హరి ఆలయానికి వెళ్ళండి. ఓ ముక్కా! ముకుందుని పాదాల మీది తులసిని వాసన చూడు. ఓ శిరసా! అధోక్షజునికి నమస్కరించు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O tongue, praise Keśava, the foe of Mura. O mind, worship Śrīdhara. O hands, offer worship. O ears, hear the stories of Acyuta. O eyes, behold Kṛṣṇa. O feet, go to Hari's temple. O nose, smell the tulasī at Mukunda's feet. O head, bow to Adhokṣaja.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 17 — The medicine for birth and death</strong>
+        <div class="scripts">
+            <div class="sanskrit">हे लोकाः शृणुत प्रसूतिमरणव्याधेश्चिकित्सामिमां<br>
+योगज्ञाः समुदाहरन्ति मुनयो यां याज्ञवल्क्यादयः ।<br>
+अन्तर्ज्योतिरमेयमेकममृतं कृष्णाख्यमापीयतां<br>
+तत्पीतं परमौषधं वितनुते निर्वाणमात्यन्तिकम् ॥ १७॥</div>
+            <div class="telugu">హే లోకాః శృణుత ప్రసూతిమరణవ్యాధేశ్చికిత్సామిమాం<br>
+యోగజ్ఞాః సముదాహరంతి మునయో యాం యాజ్ఞవల్క్యాదయః ।<br>
+అంతర్జ్యోతిరమేయమేకమమృతం కృష్ణాఖ్యమాపీయతాం<br>
+తత్పీతం పరమౌషధం వితనుతే నిర్వాణమాత్యంతికమ్ ॥ 17 ॥</div>
+        </div>
+        <div class="english">he lokāḥ śṛṇuta prasūti-maraṇa-vyādheś cikitsām imāṃ<br>
+yoga-jñāḥ samudāharanti munayo yāṃ yājñavalkyādayaḥ |<br>
+antar-jyotir ameyam ekam amṛtaṃ kṛṣṇākhyam āpīyatāṃ<br>
+tat pītaṃ paramauṣadhaṃ vitanute nirvāṇam ātyantikam || 17 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> he lokāḥ (O people), śṛṇuta (hear), prasūti-maraṇa-vyādheḥ (for the disease of birth and death), cikitsām (the cure), imām (this), yoga-jñāḥ (knowers of yoga), samudāharanti (declare), munayaḥ (sages), yām (which), yājñavalkya-ādayaḥ (Yājñavalkya and others), antar-jyotiḥ (the inner light), ameyam (immeasurable), ekam (one), amṛtam (nectar), kṛṣṇa-ākhyam (called Kṛṣṇa), āpīyatām (let it be drunk deeply), tat (that), pītam (when drunk), parama-auṣadham (supreme medicine), vitanute (bestows), nirvāṇam (liberation), ātyantikam (final).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఓ ప్రజలారా! యోగం తెలిసిన యాజ్ఞవల్క్యుడు మొదలైన మునులు చెప్పిన, పుట్టుక-చావు అనే వ్యాధికి ఈ చికిత్సను వినండి. కృష్ణుడు అనే పేరు గల, కొలవలేని, ఏకమైన అంతర్జ్యోతి అనే అమృతాన్ని తనివితీరా తాగండి. ఆ పరమ ఔషధాన్ని తాగితే శాశ్వతమైన మోక్షం లభిస్తుంది.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O people, hear this cure for the disease of birth and death, declared by sages who know yoga, such as Yājñavalkya. Drink deeply of the nectar called Kṛṣṇa — the one immeasurable inner light. That supreme medicine, once drunk, bestows final liberation.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 18 — Chant the mantra namo nārāyaṇāya</strong>
+        <div class="scripts">
+            <div class="sanskrit">हे मर्त्याः परमं हितं शृणुत वो वक्ष्यामि सङ्क्षेपतः<br>
+संसारार्णवमापदूर्मिबहुलं सम्यक्प्रविश्य स्थिताः ।<br>
+नानाज्ञानमपास्य चेतसि नमो नारायणायेत्यमुं<br>
+मन्त्रं सप्रणवं प्रणामसहितं प्रावर्तयध्वं मुहुः ॥ १८॥</div>
+            <div class="telugu">హే మర్త్యాః పరమం హితం శృణుత వో వక్ష్యామి సంక్షేపతః<br>
+సంసారార్ణవమాపదూర్మిబహుళం సమ్యక్ప్రవిశ్య స్థితాః ।<br>
+నానాజ్ఞానమపాస్య చేతసి నమో నారాయణాయేత్యముం<br>
+మంత్రం సప్రణవం ప్రణామసహితం ప్రావర్తయధ్వం ముహుః ॥ 18 ॥</div>
+        </div>
+        <div class="english">he martyāḥ paramaṃ hitaṃ śṛṇuta vo vakṣyāmi saṅkṣepataḥ<br>
+saṃsārārṇavam āpad-ūrmi-bahulaṃ samyak praviśya sthitāḥ |<br>
+nānā-jñānam apāsya cetasi namo nārāyaṇāyety amuṃ<br>
+mantraṃ sa-praṇavaṃ praṇāma-sahitaṃ prāvartayadhvaṃ muhuḥ || 18 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> he martyāḥ (O mortals), paramam (supreme), hitam (good), śṛṇuta (hear), vaḥ (to you), vakṣyāmi (I shall tell), saṅkṣepataḥ (briefly), saṃsāra-arṇavam (the ocean of worldly life), āpad-ūrmi-bahulam (full of waves of calamity), samyak (fully), praviśya (having entered), sthitāḥ (who remain), nānā-jñānam (all kinds of learning), apāsya (setting aside), cetasi (in the mind), namo nārāyaṇāya (salutations to Nārāyaṇa), iti (thus), amum (this), mantram (mantra), sa-praṇavam (with Oṃ), praṇāma-sahitam (with prostration), prāvartayadhvam (keep repeating), muhuḥ (again and again).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఓ మానవులారా! ఆపదలనే అలలతో నిండిన సంసార సముద్రంలో పూర్తిగా మునిగి ఉన్న మీకు పరమ హితమైనదాన్ని క్లుప్తంగా చెబుతాను, వినండి. రకరకాల జ్ఞానాలను పక్కన పెట్టి, ఓంకారంతో కూడిన "నమో నారాయణాయ" అనే ఈ మంత్రాన్ని నమస్కారంతో మనసులో మళ్ళీ మళ్ళీ జపించండి.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O mortals, who have fully entered and remain in the ocean of worldly life, full of waves of calamity — hear, I will tell you briefly what is supremely good for you. Setting aside all kinds of learning, repeat again and again in your mind the mantra "namo nārāyaṇāya", with Oṃ and with prostration.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 19 — Before Your glory, all else is small</strong>
+        <div class="scripts">
+            <div class="sanskrit">पृथ्वीरेणुरणुः पयांसि कणिकाः फल्गुः स्फुलिङ्गोऽलघुस्<br>
+तेजो निःश्वसनं मरुत्तनुतरं रन्ध्रं सुसूक्ष्मं नभः ।<br>
+क्षुद्रा रुद्रपितामहप्रभृतयः कीटाः समस्ताः सुराः<br>
+दृष्टे यत्र स तावको विजयते भूमावधूतावधिः ॥ १९॥</div>
+            <div class="telugu">పృథ్వీరేణురణుః పయాంసి కణికాః ఫల్గుః స్ఫులింగోఽలఘుస్<br>
+తేజో నిఃశ్వసనం మరుత్తనుతరం రంధ్రం సుసూక్ష్మం నభః ।<br>
+క్షుద్రా రుద్రపితామహప్రభృతయః కీటాః సమస్తాః సురాః<br>
+దృష్టే యత్ర స తావకో విజయతే భూమావధూతావధిః ॥ 19 ॥</div>
+        </div>
+        <div class="english">pṛthvī-reṇur aṇuḥ payāṃsi kaṇikāḥ phalguḥ sphuliṅgo ’laghus<br>
+tejo niḥśvasanaṃ marut tanutaraṃ randhraṃ su-sūkṣmaṃ nabhaḥ |<br>
+kṣudrā rudra-pitāmaha-prabhṛtayaḥ kīṭāḥ samastāḥ surāḥ<br>
+dṛṣṭe yatra sa tāvako vijayate bhūmāvadhūtāvadhiḥ || 19 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> pṛthvī (the earth), reṇuḥ (a speck of dust), aṇuḥ (tiny), payāṃsi (the waters), kaṇikāḥ (droplets), phalguḥ (insignificant), sphuliṅgaḥ (a spark), alaghuḥ tejaḥ (the mighty fire), niḥśvasanam (a mere breath), marut (the wind), tanutaram (very slender), randhram (a hole), su-sūkṣmam (very minute), nabhaḥ (the sky), kṣudrāḥ (petty), rudra-pitāmaha-prabhṛtayaḥ (Rudra, Brahmā and the rest), kīṭāḥ (insects), samastāḥ (all), surāḥ (the gods), dṛṣṭe (when seen), yatra (which), saḥ (that), tāvakaḥ (Your), vijayate (is supreme), bhūmā (greatness), avadhūta-avadhiḥ (that has cast off all limits).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> నీ అపరిమితమైన మహిమను చూసినప్పుడు — భూమి ఒక చిన్న ధూళి కణం, సముద్రాలు నీటి బిందువులు, గొప్ప అగ్ని ఒక చిన్న నిప్పురవ్వ, వాయువు ఒక నిట్టూర్పు, ఆకాశం ఒక సన్నని రంధ్రం, రుద్రుడు, బ్రహ్మ మొదలైనవారు అల్పులు, దేవతలంతా పురుగులు. హద్దులు లేని ఆ నీ మహిమ సర్వోత్కృష్టమైనది.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> Your greatness, which has cast off all limits, reigns supreme: when it is seen, the earth is a tiny speck of dust, the waters are droplets, the mighty fire an insignificant spark, the wind a mere breath, the sky a minute pinhole, Rudra, Brahmā and the rest are petty, and all the gods are insects.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 20 — May our life be spent in loving worship</strong>
+        <div class="scripts">
+            <div class="sanskrit">बद्धेनाञ्जलिना नतेन शिरसा गात्रैः सरोमोद्गमैः<br>
+कण्ठेन स्वरगद्गदेन नयनेनोद्गीर्णबाष्पाम्बुना ।<br>
+नित्यं त्वच्चरणारविन्दयुगल ध्यानामृतास्वादिना-<br>
+मस्माकं सरसीरुहाक्ष सततं सम्पद्यतां जीवितम् ॥ २०॥</div>
+            <div class="telugu">బద్ధేనాంజలినా నతేన శిరసా గాత్రైః సరోమోద్గమైః<br>
+కంఠేన స్వరగద్గదేన నయనేనోద్గీర్ణబాష్పాంబునా ।<br>
+నిత్యం త్వచ్చరణారవిందయుగళ ధ్యానామృతాస్వాదినా-<br>
+మస్మాకం సరసీరుహాక్ష సతతం సంపద్యతాం జీవితమ్ ॥ 20 ॥</div>
+        </div>
+        <div class="english">baddhenāñjalinā natena śirasā gātraiḥ saromodgamaiḥ<br>
+kaṇṭhena svara-gadgadena nayanenodgīrṇa-bāṣpāmbunā |<br>
+nityaṃ tvac-caraṇāravinda-yugala-dhyānāmṛtāsvādinā-<br>
+masmākaṃ sarasīruhākṣa satataṃ sampadyatāṃ jīvitam || 20 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> baddhena añjalinā (with joined palms), natena śirasā (with bowed head), gātraiḥ (with limbs), sa-roma-udgamaiḥ (with hair standing on end), kaṇṭhena (with a throat), svara-gadgadena (whose voice is choked), nayanena (with eyes), udgīrṇa-bāṣpa-ambunā (shedding tears), nityam (always), tvat-caraṇa-aravinda-yugala-dhyāna-amṛta-āsvādinām (who taste the nectar of meditating on Your two lotus feet), asmākam (our), sarasīruha-akṣa (O lotus-eyed one), satatam (ever), sampadyatām (may it be spent), jīvitam (life).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఓ పద్మనేత్రా! నీ పాదపద్మాల ధ్యానం అనే అమృతాన్ని ఎల్లప్పుడూ ఆస్వాదించే మా జీవితం — జోడించిన చేతులతో, వంచిన తలతో, పులకించిన శరీరంతో, గద్గదమైన కంఠంతో, ఆనందబాష్పాలు కారే కన్నులతో — ఎప్పుడూ ఇలాగే గడిచిపోవాలి.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O lotus-eyed one, may our life ever be spent like this — palms joined, head bowed, limbs thrilling, throat choked with emotion, eyes streaming with tears — always tasting the nectar of meditating on Your two lotus feet.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 21 — I know no one but You</strong>
+        <div class="scripts">
+            <div class="sanskrit">हे गोपालक हे कृपाजलनिधे हे सिन्धुकन्यापते<br>
+हे कंसान्तक हे गजेन्द्रकरुणापारीण हे माधव ।<br>
+हे रामानुज हे जगत्त्रयगुरो हे पुण्डरीकाक्ष मां<br>
+हे गोपीजननाथ पालय परं जानामि न त्वां विना ॥ २१॥</div>
+            <div class="telugu">హే గోపాలక హే కృపాజలనిధే హే సింధుకన్యాపతే<br>
+హే కంసాంతక హే గజేంద్రకరుణాపారీణ హే మాధవ ।<br>
+హే రామానుజ హే జగత్త్రయగురో హే పుండరీకాక్ష మాం<br>
+హే గోపీజననాథ పాలయ పరం జానామి న త్వాం వినా ॥ 21 ॥</div>
+        </div>
+        <div class="english">he gopālaka he kṛpā-jala-nidhe he sindhu-kanyā-pate<br>
+he kaṃsāntaka he gajendra-karuṇā-pārīṇa he mādhava |<br>
+he rāmānuja he jagat-traya-guro he puṇḍarīkākṣa māṃ<br>
+he gopī-jana-nātha pālaya paraṃ jānāmi na tvāṃ vinā || 21 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> gopālaka (cowherd), kṛpā-jala-nidhe (O ocean of compassion), sindhu-kanyā-pate (O husband of the ocean's daughter, Lakṣmī), kaṃsa-antaka (O slayer of Kaṃsa), gajendra-karuṇā-pārīṇa (O you who showed boundless compassion to Gajendra), mādhava (O Mādhava), rāma-anuja (O younger brother of Balarāma), jagat-traya-guro (O teacher of the three worlds), puṇḍarīka-akṣa (O lotus-eyed one), mām (me), gopī-jana-nātha (O Lord of the gopīs), pālaya (protect), param (other), jānāmi na (I do not know), tvām vinā (apart from You).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఓ గోపాలా! ఓ దయాసముద్రా! ఓ లక్ష్మీపతీ! ఓ కంసాంతకా! గజేంద్రుని మీద అపారమైన కరుణ చూపినవాడా! ఓ మాధవా! ఓ బలరాముని తమ్ముడా! ఓ ముల్లోకాల గురువా! ఓ పుండరీకాక్షా! ఓ గోపీజన నాథా! నన్ను కాపాడు. నువ్వు తప్ప నాకు వేరెవరూ తెలియదు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O Cowherd, O Ocean of compassion, O Lord of Lakṣmī, daughter of the ocean! O Slayer of Kaṃsa, O You who showed boundless compassion to Gajendra, O Mādhava! O younger brother of Balarāma, O Teacher of the three worlds, O Lotus-eyed one, O Lord of the gopīs — protect me. I know no one other than You.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 22 — The crest-jewel of cowherds</strong>
+        <div class="scripts">
+            <div class="sanskrit">भक्तापायभुजङ्गगारुडमणिस्त्रैलोक्यरक्षामणिः<br>
+गोपीलोचनचातकाम्बुदमणिः सौन्दर्यमुद्रामणिः ।<br>
+यः कान्तामणि रुक्मिणी घनकुचद्वन्द्वैकभूषामणिः<br>
+श्रेयो देवशिखामणिर्दिशतु नो गोपालचूडामणिः ॥ २२॥</div>
+            <div class="telugu">భక్తాపాయభుజంగగారుడమణిస్త్రైలోక్యరక్షామణిః<br>
+గోపీలోచనచాతకాంబుదమణిః సౌందర్యముద్రామణిః ।<br>
+యః కాంతామణి రుక్మిణీ ఘనకుచద్వంద్వైకభూషామణిః<br>
+శ్రేయో దేవశిఖామణిర్దిశతు నో గోపాలచూడామణిః ॥ 22 ॥</div>
+        </div>
+        <div class="english">bhaktāpāya-bhujaṅga-gāruḍa-maṇis trailokya-rakṣā-maṇiḥ<br>
+gopī-locana-cātakāmbuda-maṇiḥ saundarya-mudrā-maṇiḥ |<br>
+yaḥ kāntā-maṇi-rukmiṇī-ghana-kuca-dvandvaika-bhūṣā-maṇiḥ<br>
+śreyo deva-śikhā-maṇir diśatu no gopāla-cūḍā-maṇiḥ || 22 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> bhakta-apāya-bhujaṅga-gāruḍa-maṇiḥ (the Garuḍa-gem against the serpent of the devotees' misfortunes), trailokya-rakṣā-maṇiḥ (the protecting jewel of the three worlds), gopī-locana-cātaka-ambuda-maṇiḥ (the jewel of a rain cloud for the cātaka birds, the gopīs' eyes), saundarya-mudrā-maṇiḥ (the jewel that is the seal of beauty), yaḥ (who), kāntā-maṇi-rukmiṇī (Rukmiṇī, the jewel among women), ghana-kuca-dvandva-eka-bhūṣā-maṇiḥ (the sole ornament on her bosom), śreyaḥ (the highest good), deva-śikhā-maṇiḥ (the crest-jewel of the gods), diśatu (may He grant), naḥ (to us), gopāla-cūḍā-maṇiḥ (the crest-jewel of the cowherds).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> భక్తుల ఆపదలనే పాములకు గరుడ మణి, ముల్లోకాలను కాపాడే రక్షామణి, గోపికల కన్నులనే చాతక పక్షులకు మేఘమణి, సౌందర్యానికి ముద్రామణి, స్త్రీరత్నమైన రుక్మిణికి ఏకైక అలంకార మణి, దేవతలకు శిఖామణి అయిన గోపాల చూడామణి మాకు శ్రేయస్సును ప్రసాదించుగాక.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> May the crest-jewel of the cowherds grant us the highest good — He who is the Garuḍa-gem against the serpents of His devotees' misfortunes, the protecting jewel of the three worlds, the jewel of a rain cloud for the cātaka birds that are the gopīs' eyes, the jewel that seals all beauty, the sole ornament of Rukmiṇī, jewel among women, and the crest-jewel of the gods.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 23 — O tongue, chant the Kṛṣṇa mantra</strong>
+        <div class="scripts">
+            <div class="sanskrit">शत्रुच्छेदैकमन्त्रं सकलमुपनिषद्वाक्यसम्पूज्यमन्त्रं<br>
+संसारोत्तारमन्त्रं समुपचिततमः सङ्घनिर्याणमन्त्रम् ।<br>
+सर्वैश्वर्यैकमन्त्रं व्यसनभुजगसन्दष्टसन्त्राणमन्त्रं<br>
+जिह्वे श्रीकृष्णमन्त्रं जप जप सततं जन्मसाफल्यमन्त्रम् ॥ २३॥</div>
+            <div class="telugu">శత్రుచ్ఛేదైకమంత్రం సకలముపనిషద్వాక్యసంపూజ్యమంత్రం<br>
+సంసారోత్తారమంత్రం సముపచితతమః సంఘనిర్యాణమంత్రమ్ ।<br>
+సర్వైశ్వర్యైకమంత్రం వ్యసనభుజగసందష్టసంత్రాణమంత్రం<br>
+జిహ్వే శ్రీకృష్ణమంత్రం జప జప సతతం జన్మసాఫల్యమంత్రమ్ ॥ 23 ॥</div>
+        </div>
+        <div class="english">śatru-cchedaika-mantraṃ sakalam upaniṣad-vākya-sampūjya-mantraṃ<br>
+saṃsārottāra-mantraṃ samupacita-tamaḥ-saṅgha-niryāṇa-mantram |<br>
+sarvaiśvaryaika-mantraṃ vyasana-bhujaga-sandaṣṭa-santrāṇa-mantraṃ<br>
+jihve śrī-kṛṣṇa-mantraṃ japa japa satataṃ janma-sāphalya-mantram || 23 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> śatru-cheda-eka-mantram (the one mantra that destroys enemies), sakalam (whole), upaniṣad-vākya-sampūjya-mantram (the mantra revered by all the sayings of the Upaniṣads), saṃsāra-uttāra-mantram (the mantra that carries one across saṃsāra), samupacita-tamaḥ-saṅgha-niryāṇa-mantram (the mantra that drives away the accumulated mass of darkness), sarva-aiśvarya-eka-mantram (the one mantra for all prosperity), vyasana-bhujaga-sandaṣṭa-santrāṇa-mantram (the mantra that saves those bitten by the serpent of misfortune), jihve (O tongue), śrī-kṛṣṇa-mantram (the mantra of Śrī Kṛṣṇa), japa (chant), satatam (always), janma-sāphalya-mantram (the mantra that makes one's birth fruitful).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఓ నాలుకా! శత్రువులను నాశనం చేసే ఏకైక మంత్రం, ఉపనిషత్తుల వాక్యాలన్నీ పూజించే మంత్రం, సంసారాన్ని దాటించే మంత్రం, పోగుపడిన అజ్ఞానాంధకారాన్ని తొలగించే మంత్రం, సకల ఐశ్వర్యాలను ఇచ్చే మంత్రం, కష్టాలనే పాము కాటు వేసినవారిని కాపాడే మంత్రం, జన్మను సఫలం చేసే మంత్రం అయిన శ్రీకృష్ణ మంత్రాన్ని ఎల్లప్పుడూ జపించు, జపించు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O tongue, chant, chant always the mantra of Śrī Kṛṣṇa — the one mantra that destroys enemies, revered by all the sayings of the Upaniṣads; the mantra that carries one across saṃsāra and drives away the accumulated mass of darkness; the one mantra for all prosperity, which saves those bitten by the serpent of misfortune; the mantra that makes one's birth fruitful.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 24 — Drink the divine medicine, Kṛṣṇa</strong>
+        <div class="scripts">
+            <div class="sanskrit">व्यामोह प्रशमौषधं मुनिमनोवृत्ति प्रवृत्त्यौषधं<br>
+दैत्येन्द्रार्तिकरौषधं त्रिभुवनी सञ्जीवनैकौषधम् ।<br>
+भक्तात्यन्तहितौषधं भवभयप्रध्वंसनैकौषधं<br>
+श्रेयःप्राप्तिकरौषधं पिब मनः श्रीकृष्णदिव्यौषधम् ॥ २४॥</div>
+            <div class="telugu">వ్యామోహ ప్రశమౌషధం మునిమనోవృత్తి ప్రవృత్త్యౌషధం<br>
+దైత్యేంద్రార్తికరౌషధం త్రిభువనీ సంజీవనైకౌషధమ్ ।<br>
+భక్తాత్యంతహితౌషధం భవభయప్రధ్వంసనైకౌషధం<br>
+శ్రేయఃప్రాప్తికరౌషధం పిబ మనః శ్రీకృష్ణదివ్యౌషధమ్ ॥ 24 ॥</div>
+        </div>
+        <div class="english">vyāmoha-praśamauṣadhaṃ muni-mano-vṛtti-pravṛttyauṣadhaṃ<br>
+daityendrārti-karauṣadhaṃ tri-bhuvanī-sañjīvanaikauṣadham |<br>
+bhaktātyanta-hitauṣadhaṃ bhava-bhaya-pradhvaṃsanaikauṣadhaṃ<br>
+śreyaḥ-prāpti-karauṣadhaṃ piba manaḥ śrī-kṛṣṇa-divyauṣadham || 24 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> vyāmoha-praśama-auṣadham (the medicine that calms delusion), muni-manaḥ-vṛtti-pravṛtti-auṣadham (the medicine that sets the sages' minds in motion), daitya-indra-ārti-kara-auṣadham (the medicine that pains the demon kings), tri-bhuvanī-sañjīvana-eka-auṣadham (the one life-giving medicine of the three worlds), bhakta-atyanta-hita-auṣadham (the medicine most beneficial to devotees), bhava-bhaya-pradhvaṃsana-eka-auṣadham (the one medicine that destroys the fear of worldly existence), śreyaḥ-prāpti-kara-auṣadham (the medicine that brings the highest good), piba (drink), manaḥ (O mind), śrī-kṛṣṇa-divya-auṣadham (the divine medicine, Śrī Kṛṣṇa).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఓ మనసా! మోహాన్ని శాంతింపజేసే ఔషధం, మునుల మనసులను నడిపించే ఔషధం, రాక్షస రాజులకు బాధ కలిగించే ఔషధం, ముల్లోకాలకూ ప్రాణం పోసే ఏకైక ఔషధం, భక్తులకు ఎంతో హితమైన ఔషధం, సంసార భయాన్ని నాశనం చేసే ఏకైక ఔషధం, శ్రేయస్సును ఇచ్చే ఔషధం అయిన శ్రీకృష్ణుడు అనే దివ్య ఔషధాన్ని తాగు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O mind, drink the divine medicine, Śrī Kṛṣṇa — the medicine that calms delusion and sets the sages' minds in motion, the medicine that pains the demon kings, the one life-giving medicine of the three worlds, the medicine most beneficial to devotees, the one medicine that destroys the fear of worldly existence, the medicine that brings the highest good.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 25 — Without remembering Nārāyaṇa, all is in vain</strong>
+        <div class="scripts">
+            <div class="sanskrit">आम्नायाभ्यसनान्यरण्यरुदितं वेदव्रतान्यन्वहं<br>
+मेदश्छेदफलानि पूर्तविधयः सर्वे हुतं भस्मनि ।<br>
+तीर्थानामवगाहनानि च गजस्नानं विना यत्पद-<br>
+द्वन्द्वाम्भोरुहसंस्मृतिर्विजयते देवः स नारायणः ॥ २५॥</div>
+            <div class="telugu">ఆమ్నాయాభ్యసనాన్యరణ్యరుదితం వేదవ్రతాన్యన్వహం<br>
+మేదశ్ఛేదఫలాని పూర్తవిధయః సర్వే హుతం భస్మని ।<br>
+తీర్థానామవగాహనాని చ గజస్నానం వినా యత్పద-<br>
+ద్వంద్వాంభోరుహసంస్మృతిర్విజయతే దేవః స నారాయణః ॥ 25 ॥</div>
+        </div>
+        <div class="english">āmnāyābhyasanāny araṇya-ruditaṃ veda-vratāny anvahaṃ<br>
+medaś-cheda-phalāni pūrta-vidhayaḥ sarve hutaṃ bhasmani |<br>
+tīrthānām avagāhanāni ca gaja-snānaṃ vinā yat-pada-<br>
+dvandvāmbhoruha-saṃsmṛtir vijayate devaḥ sa nārāyaṇaḥ || 25 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> āmnāya-abhyasanāni (studying the Vedas), araṇya-ruditam (crying in the wilderness), veda-vratāni (Vedic vows), anvaham (daily), medaḥ-cheda-phalāni (whose only fruit is losing fat), pūrta-vidhayaḥ (works of public charity), sarve (all), hutam (an offering), bhasmani (into ashes), tīrthānām (in holy waters), avagāhanāni (bathing), ca (and), gaja-snānam (an elephant's bath), vinā (without), yat-pada-dvandva-ambhoruha-saṃsmṛtiḥ (the remembrance of whose two lotus feet), vijayate (is victorious), devaḥ (the Lord), saḥ (that), nārāyaṇaḥ (Nārāyaṇa).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఎవరి పాదపద్మాల స్మరణ లేకపోతే — వేదాధ్యయనం అడవిలో ఏడుపు లాంటిది, ప్రతిరోజూ చేసే వేద వ్రతాలు కేవలం కొవ్వు కరిగించే శ్రమ, దానధర్మాలన్నీ బూడిదలో పోసిన హోమం, పుణ్యతీర్థాలలో స్నానాలు ఏనుగు స్నానం లాంటివి అవుతాయో — ఆ నారాయణ దేవునికి జయం.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> Victory to Lord Nārāyaṇa! Without remembrance of His two lotus feet, the study of the Vedas is crying in the wilderness, daily Vedic vows only make one lose fat, all works of charity are offerings poured into ashes, and bathing in holy waters is an elephant's bath.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 26 — Why did my speech not turn to Him before?</strong>
+        <div class="scripts">
+            <div class="sanskrit">श्रीमन्नाम प्रोच्य नारायणाख्यं के न प्रापुर्वाञ्छितं पापिनोऽपि ।<br>
+हा नः पूर्वं वाक्प्रवृत्ता न तस्मिन् तेन प्राप्तं गर्भवासादिदुःखम् ॥ २६॥</div>
+            <div class="telugu">శ్రీమన్నామ ప్రోచ్య నారాయణాఖ్యం కే న ప్రాపుర్వాంఛితం పాపినోఽపి ।<br>
+హా నః పూర్వం వాక్ప్రవృత్తా న తస్మిన్ తేన ప్రాప్తం గర్భవాసాదిదుఃఖమ్ ॥ 26 ॥</div>
+        </div>
+        <div class="english">śrīman-nāma procya nārāyaṇākhyaṃ ke na prāpur vāñchitaṃ pāpino ’pi |<br>
+hā naḥ pūrvaṃ vāk pravṛttā na tasmin tena prāptaṃ garbha-vāsādi-duḥkham || 26 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> śrīmat-nāma (the auspicious name), procya (having uttered), nārāyaṇa-ākhyam (called Nārāyaṇa), ke na (who has not), prāpuḥ (attained), vāñchitam (what they desired), pāpinaḥ (sinners), api (even), hā (alas), naḥ (our), pūrvam (before), vāk (speech), pravṛttā na (did not turn), tasmin (to it), tena (therefore), prāptam (was obtained), garbha-vāsa-ādi-duḥkham (the suffering of dwelling in the womb and the rest).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> "నారాయణ" అనే శుభనామాన్ని ఉచ్చరించి పాపులు కూడా కోరినది పొందారు — పొందనివారు ఎవరు? అయ్యో! ఇంతకు ముందు మా నోరు ఆ నామం వైపు మళ్ళలేదు. అందుకే గర్భవాసం మొదలైన దుఃఖాలు మాకు కలిగాయి.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> Uttering the auspicious name "Nārāyaṇa", who has not attained what they desired — even sinners? Alas, our speech did not turn to it before; that is why we suffered dwelling in the womb and the rest.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 27 — Remember me as the servant of Your servants</strong>
+        <div class="scripts">
+            <div class="sanskrit">मज्जन्मनः फलमिदं मधुकैटभारे मत्प्रार्थनीय मदनुग्रह एष एव ।<br>
+त्वद्भृत्यभृत्य परिचारक भृत्यभृत्य भृत्यस्य भृत्य इति मां स्मर लोकनाथ ॥ २७॥</div>
+            <div class="telugu">మజ్జన్మనః ఫలమిదం మధుకైటభారే మత్ప్రార్థనీయ మదనుగ్రహ ఏష ఏవ ।<br>
+త్వద్భృత్యభృత్య పరిచారక భృత్యభృత్య భృత్యస్య భృత్య ఇతి మాం స్మర లోకనాథ ॥ 27 ॥</div>
+        </div>
+        <div class="english">maj-janmanaḥ phalam idaṃ madhu-kaiṭabhāre mat-prārthanīya mad-anugraha eṣa eva |<br>
+tvad-bhṛtya-bhṛtya-paricāraka-bhṛtya-bhṛtya-bhṛtyasya bhṛtya iti māṃ smara loka-nātha || 27 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> mat-janmanaḥ (of my birth), phalam (the fruit), idam (this), madhu-kaiṭabha-are (O foe of Madhu and Kaiṭabha), mat-prārthanīya (O You to whom I pray), mat-anugrahaḥ (Your grace to me), eṣaḥ eva (this alone), tvat-bhṛtya-bhṛtya-paricāraka-bhṛtya-bhṛtya-bhṛtyasya (of the servant of the servant of the attendant of the servant of the servant of Your servant), bhṛtyaḥ (servant), iti (thus), mām (me), smara (remember), loka-nātha (O Lord of the world).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> మధుకైటభులను సంహరించినవాడా! నేను ప్రార్థించే దేవా! లోకనాథా! "నీ సేవకుని సేవకుని పరిచారకుని సేవకుని సేవకుని సేవకునికి సేవకుడు" అని నన్ను గుర్తుంచుకో. నా జన్మకు ఇదే ఫలం, నాకు ఇదే నీ అనుగ్రహం.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O foe of Madhu and Kaiṭabha, O You to whom I pray, O Lord of the world: remember me as the servant of the servant of the servant of the servant of the attendant of the servant of the servant of Your servant. This is the fruit of my birth; this alone is Your grace to me.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 28 — Why serve petty men when Nārāyaṇa is here?</strong>
+        <div class="scripts">
+            <div class="sanskrit">नाथे नः पुरुषोत्तमे त्रिजगतामेकाधिपे चेतसा<br>
+सेव्ये स्वस्य पदस्य दातरि सुरे नारायणे तिष्ठति ।<br>
+यं कञ्चित्पुरुषाधमं कतिपयग्रामेशमल्पार्थदं<br>
+सेवायै मृगयामहे नरमहो मूका वराका वयम् ॥ २८॥</div>
+            <div class="telugu">నాథే నః పురుషోత్తమే త్రిజగతామేకాధిపే చేతసా<br>
+సేవ్యే స్వస్య పదస్య దాతరి సురే నారాయణే తిష్ఠతి ।<br>
+యం కంచిత్పురుషాధమం కతిపయగ్రామేశమల్పార్థదం<br>
+సేవాయై మృగయామహే నరమహో మూకా వరాకా వయమ్ ॥ 28 ॥</div>
+        </div>
+        <div class="english">nāthe naḥ puruṣottame tri-jagatām ekādhipe cetasā<br>
+sevye svasya padasya dātari sure nārāyaṇe tiṣṭhati |<br>
+yaṃ kañcit puruṣādhamaṃ katipaya-grāmeśam alpārtha-daṃ<br>
+sevāyai mṛgayāmahe naram aho mūkā varākā vayam || 28 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> nāthe (when the Lord), naḥ (our), puruṣa-uttame (the Supreme Person), tri-jagatām (of the three worlds), eka-adhipe (the sole ruler), cetasā sevye (who can be served with the mind alone), svasya padasya dātari (who gives His own abode), sure (God), nārāyaṇe (Nārāyaṇa), tiṣṭhati (is present), yam kañcit (some), puruṣa-adhamam (lowest of men), katipaya-grāma-īśam (lord of a few villages), alpa-artha-dam (giver of little wealth), sevāyai (for service), mṛgayāmahe (we seek out), naram (a man), aho (alas), mūkāḥ (dumb), varākāḥ (wretched), vayam (we).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> మన నాథుడు, పురుషోత్తముడు, ముల్లోకాలకూ ఏకైక అధిపతి, మనసుతోనే సేవించదగినవాడు, తన పరమపదాన్నే ఇచ్చేవాడు అయిన నారాయణ దేవుడు ఉండగా — కొన్ని గ్రామాలకు అధిపతి, కొద్ది ధనం ఇచ్చే ఏదో ఒక నీచ మానవుని సేవ కోసం వెతుకుతున్నాం. అయ్యో, మనం ఎంత మూర్ఖులం, ఎంత దీనులం!</div>
+        <div class="full-meaning"><strong>Meaning:</strong> While Nārāyaṇa is here — our Lord, the Supreme Person, sole ruler of the three worlds, who can be served with the mind alone and who gives His own abode — we go looking to serve some lowly man, lord of a few villages, who gives little wealth. Alas, how foolish and wretched we are!</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 29 — Kāma, leave my mind</strong>
+        <div class="scripts">
+            <div class="sanskrit">मदन परिहर स्थितिं मदीये मनसि मुकुन्दपदारविन्दधाम्नि ।<br>
+हरनयनकृशानुना कृशोऽसि स्मरसि न चक्रपराक्रमं मुरारेः ॥ २९॥</div>
+            <div class="telugu">మదన పరిహర స్థితిం మదీయే మనసి ముకుందపదారవిందధామ్ని ।<br>
+హరనయనకృశానునా కృశోఽసి స్మరసి న చక్రపరాక్రమం మురారేః ॥ 29 ॥</div>
+        </div>
+        <div class="english">madana parihara sthitiṃ madīye manasi mukunda-padāravinda-dhāmni |<br>
+hara-nayana-kṛśānunā kṛśo ’si smarasi na cakra-parākramaṃ murāreḥ || 29 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> madana (O Kāma, god of desire), parihara (give up), sthitim (your stay), madīye (in my), manasi (mind), mukunda-pada-aravinda-dhāmni (the abode of Mukunda's lotus feet), hara-nayana-kṛśānunā (by the fire of Śiva's eye), kṛśaḥ (wasted), asi (you are), smarasi na (do you not remember), cakra-parākramam (the might of the discus), mura-areḥ (of Murāri).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఓ మన్మథా! ముకుందుని పాదపద్మాలకు నివాసమైన నా మనసులో ఉండటం మానుకో. శివుని కంటి అగ్నితో ఇప్పటికే నువ్వు కృశించిపోయావు. మురారి చక్రం యొక్క పరాక్రమం నీకు గుర్తు లేదా?</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O Kāma, give up your stay in my mind, which is the abode of Mukunda's lotus feet. You have already been wasted by the fire of Śiva's eye — do you not remember the might of Murāri's discus?</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 30 — O tongue, recite the names of Nārāyaṇa</strong>
+        <div class="scripts">
+            <div class="sanskrit">तत्त्वं ब्रुवाणानि परं परस्मान्मधु क्षरन्तीव सतां फलानि ।<br>
+प्रावर्तय प्राञ्जलिरस्मि जिह्वे नामानि नारायण गोचराणि ॥ ३०॥</div>
+            <div class="telugu">తత్త్వం బ్రువాణాని పరం పరస్మాన్మధు క్షరంతీవ సతాం ఫలాని ।<br>
+ప్రావర్తయ ప్రాంజలిరస్మి జిహ్వే నామాని నారాయణ గోచరాణి ॥ 30 ॥</div>
+        </div>
+        <div class="english">tattvaṃ bruvāṇāni paraṃ parasmān madhu kṣarantīva satāṃ phalāni |<br>
+prāvartaya prāñjalir asmi jihve nāmāni nārāyaṇa-gocarāṇi || 30 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> tattvam (the truth), bruvāṇāni (which declare), param parasmāt (higher than the highest), madhu (honey), kṣaranti (flow), iva (as if), satām (of the good), phalāni (fruits), prāvartaya (recite), prāñjaliḥ (with joined palms), asmi (I am), jihve (O tongue), nāmāni (the names), nārāyaṇa-gocarāṇi (that refer to Nārāyaṇa).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఓ నాలుకా! చేతులు జోడించి నిన్ను వేడుకుంటున్నాను — పరాత్పరమైన తత్త్వాన్ని తెలిపేవి, సజ్జనులకు ఫలాల్లా తేనె కార్చేవి అయిన నారాయణుని నామాలను పలుకు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O tongue, I beg you with joined palms: recite the names of Nārāyaṇa, which declare the truth higher than the highest and which, like fruits for the good, seem to drip honey.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 31 — Drink the elixir of Kṛṣṇa</strong>
+        <div class="scripts">
+            <div class="sanskrit">इदं शरीरं परिणामपेशलं पतत्यवश्यं श्लथसन्धिजर्जरम् ।<br>
+किमौषधैः क्लिश्यसि मूढ दुर्मते निरामयं कृष्णरसायनं पिब ॥ ३१॥</div>
+            <div class="telugu">ఇదం శరీరం పరిణామపేశలం పతత్యవశ్యం శ్లథసంధిజర్జరమ్ ।<br>
+కిమౌషధైః క్లిశ్యసి మూఢ దుర్మతే నిరామయం కృష్ణరసాయనం పిబ ॥ 31 ॥</div>
+        </div>
+        <div class="english">idaṃ śarīraṃ pariṇāma-peśalaṃ pataty avaśyaṃ ślatha-sandhi-jarjaram |<br>
+kim auṣadhaiḥ kliśyasi mūḍha durmate nirāmayaṃ kṛṣṇa-rasāyanaṃ piba || 31 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> idam (this), śarīram (body), pariṇāma-peśalam (subject to change), patati (falls), avaśyam (surely), ślatha-sandhi-jarjaram (worn out, with loosened joints), kim (why), auṣadhaiḥ (with medicines), kliśyasi (do you trouble yourself), mūḍha (O fool), durmate (O ill-minded one), nirāmayam (that cures all ills), kṛṣṇa-rasāyanam (the elixir of Kṛṣṇa), piba (drink).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> మార్పు చెందే ఈ శరీరం కీళ్ళు సడలి, శిథిలమై తప్పకుండా పడిపోతుంది. ఓ మూఢుడా, దుర్బుద్ధీ! మందులతో ఎందుకు కష్టపడతావు? రోగం లేకుండా చేసే కృష్ణ రసాయనాన్ని తాగు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> This body, ever changing, will surely fall, worn out, its joints loosened. O fool, O ill-minded one, why trouble yourself with medicines? Drink the elixir of Kṛṣṇa, which cures all ills.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 32 — Your family is divine; I know nothing but You</strong>
+        <div class="scripts">
+            <div class="sanskrit">दारा वाराकरवरसुता ते तनूजो विरिञ्चिः<br>
+स्तोता वेदस्तव सुरगणो भृत्यवर्गः प्रसादः ।<br>
+मुक्तिर्माया जगदविकलं तावकी देवकी ते<br>
+माता मित्रं बलरिपुसुतस्त्वय्यतोऽन्यन्न जाने ॥ ३२॥</div>
+            <div class="telugu">దారా వారాకరవరసుతా తే తనూజో విరించిః<br>
+స్తోతా వేదస్తవ సురగణో భృత్యవర్గః ప్రసాదః ।<br>
+ముక్తిర్మాయా జగదవికలం తావకీ దేవకీ తే<br>
+మాతా మిత్రం బలరిపుసుతస్త్వయ్యతోఽన్యన్న జానే ॥ 32 ॥</div>
+        </div>
+        <div class="english">dārā vārākara-vara-sutā te tanūjo viriñciḥ<br>
+stotā vedas tava sura-gaṇo bhṛtya-vargaḥ prasādaḥ |<br>
+muktir māyā jagad avikalaṃ tāvakī devakī te<br>
+mātā mitraṃ bala-ripu-sutas tvayy ato ’nyan na jāne || 32 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> dārāḥ (wife), vārākara-vara-sutā (the noble daughter of the ocean, Lakṣmī), te (Your), tanūjaḥ (son), viriñciḥ (Brahmā), stotā (praiser), vedaḥ (the Veda), tava (Your), sura-gaṇaḥ (the host of gods), bhṛtya-vargaḥ (band of servants), prasādaḥ (grace), muktiḥ (liberation), māyā (Your power of illusion), jagat avikalam (the whole world), tāvakī (Yours), devakī (Devakī), mātā (mother), mitram (friend), bala-ripu-sutaḥ (Arjuna, son of Indra, the foe of Bala), tvayi (in You), ataḥ (therefore), anyat (anything else), na jāne (I do not know).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> నీ భార్య సముద్రుని శ్రేష్ఠమైన కూతురు లక్ష్మి. నీ కుమారుడు బ్రహ్మ. నిన్ను స్తుతించేది వేదం. దేవగణాలు నీ సేవకులు. నీ అనుగ్రహమే ముక్తి. సమస్త జగత్తూ నీ మాయ. దేవకి నీ తల్లి. ఇంద్రుని కుమారుడైన అర్జునుడు నీ మిత్రుడు. అందుకే నీవు తప్ప మరేదీ నాకు తెలియదు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> Your wife is Lakṣmī, the noble daughter of the ocean; Your son is Brahmā; Your praiser is the Veda; the hosts of gods are Your servants; Your grace is liberation; the whole world is Your māyā; Devakī is Your mother; Your friend is Arjuna, son of Indra. Therefore I know nothing other than You.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 33 — Kṛṣṇa, protect me</strong>
+        <div class="scripts">
+            <div class="sanskrit">कृष्णो रक्षतु नो जगत्त्रयगुरुः कृष्णं नमस्याम्यहं<br>
+कृष्णेनामरशत्रवो विनिहताः कृष्णाय तस्मै नमः ।<br>
+कृष्णादेव समुत्थितं जगदिदं कृष्णस्य दासोऽस्म्यहं<br>
+कृष्णे तिष्ठति सर्वमेतदखिलं हे कृष्ण रक्षस्व माम् ॥ ३३॥</div>
+            <div class="telugu">కృష్ణో రక్షతు నో జగత్త్రయగురుః కృష్ణం నమస్యామ్యహం<br>
+కృష్ణేనామరశత్రవో వినిహతాః కృష్ణాయ తస్మై నమః ।<br>
+కృష్ణాదేవ సముత్థితం జగదిదం కృష్ణస్య దాసోఽస్మ్యహం<br>
+కృష్ణే తిష్ఠతి సర్వమేతదఖిలం హే కృష్ణ రక్షస్వ మామ్ ॥ 33 ॥</div>
+        </div>
+        <div class="english">kṛṣṇo rakṣatu no jagat-traya-guruḥ kṛṣṇaṃ namasyāmy ahaṃ<br>
+kṛṣṇenāmara-śatravo vinihatāḥ kṛṣṇāya tasmai namaḥ |<br>
+kṛṣṇād eva samutthitaṃ jagad idaṃ kṛṣṇasya dāso ’smy ahaṃ<br>
+kṛṣṇe tiṣṭhati sarvam etad akhilaṃ he kṛṣṇa rakṣasva mām || 33 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> kṛṣṇaḥ (Kṛṣṇa), rakṣatu (may He protect), naḥ (us), jagat-traya-guruḥ (teacher of the three worlds), namasyāmi (I bow), aham (I), kṛṣṇena (by Kṛṣṇa), amara-śatravaḥ (the enemies of the gods), vinihatāḥ (were slain), kṛṣṇāya (to Kṛṣṇa), tasmai (to Him), namaḥ (salutations), kṛṣṇāt (from Kṛṣṇa), eva (alone), samutthitam (arose), jagat (world), idam (this), kṛṣṇasya (of Kṛṣṇa), dāsaḥ (servant), asmi (am), kṛṣṇe (in Kṛṣṇa), tiṣṭhati (rests), sarvam etat akhilam (all of this, entirely), rakṣasva (protect), mām (me).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ముల్లోకాలకూ గురువైన కృష్ణుడు మమ్మల్ని రక్షించుగాక. కృష్ణునికి నేను నమస్కరిస్తున్నాను. కృష్ణుని చేత దేవశత్రువులు సంహరించబడ్డారు; ఆ కృష్ణునికి నమస్కారం. ఈ జగత్తు కృష్ణుని నుండే పుట్టింది. నేను కృష్ణుని దాసుడను. ఇదంతా కృష్ణునిలోనే ఉంది. ఓ కృష్ణా, నన్ను రక్షించు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> May Kṛṣṇa, teacher of the three worlds, protect us. I bow to Kṛṣṇa. By Kṛṣṇa the enemies of the gods were slain — salutations to that Kṛṣṇa. From Kṛṣṇa alone this world arose; I am Kṛṣṇa's servant. In Kṛṣṇa rests all of this, entirely. O Kṛṣṇa, protect me.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 34 — Lift me out, O Puruṣottama</strong>
+        <div class="scripts">
+            <div class="sanskrit">तत्त्वं प्रसीद भगवन् कुरु मय्यनाथे विष्णो कृपां परमकारुणिकः किल त्वम् ।<br>
+संसारसागरनिमग्नमनन्तदीनमुद्धर्तुमर्हसि हरे पुरुषोत्तमोऽसि ॥ ३४॥</div>
+            <div class="telugu">తత్త్వం ప్రసీద భగవన్ కురు మయ్యనాథే విష్ణో కృపాం పరమకారుణికః కిల త్వమ్ ।<br>
+సంసారసాగరనిమగ్నమనంతదీనముద్ధర్తుమర్హసి హరే పురుషోత్తమోఽసి ॥ 34 ॥</div>
+        </div>
+        <div class="english">tat tvaṃ prasīda bhagavan kuru mayy anāthe viṣṇo kṛpāṃ parama-kāruṇikaḥ kila tvam |<br>
+saṃsāra-sāgara-nimagnam ananta-dīnam uddhartum arhasi hare puruṣottamo ’si || 34 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> tat (therefore), tvam (You), prasīda (be gracious), bhagavan (O Lord), kuru (show), mayi (to me), anāthe (who am helpless), viṣṇo (O Viṣṇu), kṛpām (compassion), parama-kāruṇikaḥ (supremely compassionate), kila (indeed), saṃsāra-sāgara-nimagnam (sunk in the ocean of saṃsāra), ananta-dīnam (endlessly wretched), uddhartum (to lift up), arhasi (You should), hare (O Hari), puruṣa-uttamaḥ (the Supreme Person), asi (You are).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> అందుకే భగవాన్! ప్రసన్నుడవు కా. ఓ విష్ణూ! దిక్కులేని నా మీద దయ చూపు — నువ్వు పరమ కారుణికుడవు కదా. ఓ హరీ! సంసార సాగరంలో మునిగిపోయిన, అంతులేని దీనుడైన నన్ను పైకి లాగాలి. నువ్వు పురుషోత్తముడవు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> Therefore be gracious, O Lord. O Viṣṇu, show compassion to me, who am helpless — You are indeed supremely compassionate. O Hari, You should lift me out, sunk in the ocean of saṃsāra and endlessly wretched, for You are the Supreme Person.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 35 — Nārāyaṇa alone</strong>
+        <div class="scripts">
+            <div class="sanskrit">नमामि नारायणपादपङ्कजं करोमि नारायणपूजनं सदा ।<br>
+वदामि नारायणनाम निर्मलं स्मरामि नारायणतत्त्वमव्ययम् ॥ ३५॥</div>
+            <div class="telugu">నమామి నారాయణపాదపంకజం కరోమి నారాయణపూజనం సదా ।<br>
+వదామి నారాయణనామ నిర్మలం స్మరామి నారాయణతత్త్వమవ్యయమ్ ॥ 35 ॥</div>
+        </div>
+        <div class="english">namāmi nārāyaṇa-pāda-paṅkajaṃ karomi nārāyaṇa-pūjanaṃ sadā |<br>
+vadāmi nārāyaṇa-nāma nirmalaṃ smarāmi nārāyaṇa-tattvam avyayam || 35 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> namāmi (I bow to), nārāyaṇa-pāda-paṅkajam (the lotus feet of Nārāyaṇa), karomi (I do), nārāyaṇa-pūjanam (the worship of Nārāyaṇa), sadā (always), vadāmi (I utter), nārāyaṇa-nāma (the name of Nārāyaṇa), nirmalam (pure), smarāmi (I remember), nārāyaṇa-tattvam (the truth that is Nārāyaṇa), avyayam (imperishable).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> నారాయణుని పాదపద్మాలకు నమస్కరిస్తాను. ఎల్లప్పుడూ నారాయణుని పూజిస్తాను. నిర్మలమైన నారాయణ నామాన్ని పలుకుతాను. నాశనం లేని నారాయణ తత్త్వాన్ని స్మరిస్తాను.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> I bow to the lotus feet of Nārāyaṇa; I always worship Nārāyaṇa; I utter the pure name of Nārāyaṇa; I remember the imperishable truth that is Nārāyaṇa.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 36 — A garland of names</strong>
+        <div class="scripts">
+            <div class="sanskrit">श्रीनाथ नारायण वासुदेव श्रीकृष्ण भक्तप्रिय चक्रपाणे ।<br>
+श्रीपद्मनाभाच्युत कैटभारे श्रीराम पद्माक्ष हरे मुरारे ॥ ३६॥</div>
+            <div class="telugu">శ్రీనాథ నారాయణ వాసుదేవ శ్రీకృష్ణ భక్తప్రియ చక్రపాణే ।<br>
+శ్రీపద్మనాభాచ్యుత కైటభారే శ్రీరామ పద్మాక్ష హరే మురారే ॥ 36 ॥</div>
+        </div>
+        <div class="english">śrī-nātha nārāyaṇa vāsudeva śrī-kṛṣṇa bhakta-priya cakra-pāṇe |<br>
+śrī-padmanābhācyuta kaiṭabhāre śrī-rāma padmākṣa hare murāre || 36 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> śrī-nātha (Lord of Lakṣmī), nārāyaṇa (Nārāyaṇa), vāsudeva (son of Vasudeva), śrī-kṛṣṇa (Śrī Kṛṣṇa), bhakta-priya (dear to devotees), cakra-pāṇe (O bearer of the discus), śrī-padmanābha (lotus-navelled one), acyuta (unfallen one), kaiṭabha-are (O foe of Kaiṭabha), śrī-rāma (Śrī Rāma), padma-akṣa (lotus-eyed one), hare (O Hari), mura-are (O foe of Mura).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> ఓ శ్రీనాథా! నారాయణా! వాసుదేవా! శ్రీకృష్ణా! భక్తప్రియా! చక్రపాణీ! శ్రీపద్మనాభా! అచ్యుతా! కైటభారీ! శ్రీరామా! పద్మాక్షా! హరీ! మురారీ!</div>
+        <div class="full-meaning"><strong>Meaning:</strong> O Lord of Śrī, Nārāyaṇa, Vāsudeva, Śrī Kṛṣṇa, dear to devotees, bearer of the discus! O Śrī Padmanābha, Acyuta, foe of Kaiṭabha, Śrī Rāma, lotus-eyed one, Hari, foe of Mura!</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 37 — Able to say His names, yet people do not</strong>
+        <div class="scripts">
+            <div class="sanskrit">अनन्त वैकुण्ठ मुकुन्द कृष्ण गोविन्द दामोदर माधवेति ।<br>
+वक्तुं समर्थोऽपि न वक्ति कश्चिदहो जनानां व्यसनाभिमुख्यम् ॥ ३७॥</div>
+            <div class="telugu">అనంత వైకుంఠ ముకుంద కృష్ణ గోవింద దామోదర మాధవేతి ।<br>
+వక్తుం సమర్థోఽపి న వక్తి కశ్చిదహో జనానాం వ్యసనాభిముఖ్యమ్ ॥ 37 ॥</div>
+        </div>
+        <div class="english">ananta vaikuṇṭha mukunda kṛṣṇa govinda dāmodara mādhaveti |<br>
+vaktuṃ samartho ’pi na vakti kaścid aho janānāṃ vyasanābhimukhyam || 37 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> ananta (O endless one), vaikuṇṭha (O Lord of Vaikuṇṭha), mukunda (O Mukunda), kṛṣṇa (O Kṛṣṇa), govinda (O Govinda), dāmodara (O Dāmodara), mādhava (O Mādhava), iti (thus), vaktum (to say), samarthaḥ (able), api (though), na vakti (does not say), kaścit (anyone), aho (alas), janānām (of people), vyasana-ābhimukhyam (inclination toward misfortune).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> "అనంతా, వైకుంఠా, ముకుందా, కృష్ణా, గోవిందా, దామోదరా, మాధవా" అని పలకగలిగి ఉండి కూడా ఎవరూ పలకరు. అయ్యో! కష్టాల వైపే మొగ్గే మనుషుల తీరు ఎంత విచిత్రం!</div>
+        <div class="full-meaning"><strong>Meaning:</strong> Though able to say "Ananta, Vaikuṇṭha, Mukunda, Kṛṣṇa, Govinda, Dāmodara, Mādhava," no one says them. Alas, how people are drawn toward their own misfortune!</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 38 — Those who meditate on Viṣṇu reach the highest</strong>
+        <div class="scripts">
+            <div class="sanskrit">ध्यायन्ति ये विष्णुमनन्तमव्ययं हृत्पद्ममध्ये सततं व्यवस्थितम् ।<br>
+समाहितानां सतताभयप्रदं ते यान्ति सिद्धिं परमां च वैष्णवीम् ॥ ३८॥</div>
+            <div class="telugu">ధ్యాయంతి యే విష్ణుమనంతమవ్యయం హృత్పద్మమధ్యే సతతం వ్యవస్థితమ్ ।<br>
+సమాహితానాం సతతాభయప్రదం తే యాంతి సిద్ధిం పరమాం చ వైష్ణవీమ్ ॥ 38 ॥</div>
+        </div>
+        <div class="english">dhyāyanti ye viṣṇum anantam avyayaṃ hṛt-padma-madhye satataṃ vyavasthitam |<br>
+samāhitānāṃ satatābhaya-pradaṃ te yānti siddhiṃ paramāṃ ca vaiṣṇavīm || 38 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> dhyāyanti (meditate on), ye (those who), viṣṇum (Viṣṇu), anantam (endless), avyayam (imperishable), hṛt-padma-madhye (in the middle of the heart-lotus), satatam (always), vyavasthitam (dwelling), samāhitānām (of the concentrated), satata-abhaya-pradam (ever the giver of fearlessness), te (they), yānti (reach), siddhim (perfection), paramām (supreme), ca (and), vaiṣṇavīm (of Viṣṇu).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> అనంతుడు, నాశనం లేనివాడు, హృదయపద్మం మధ్యలో ఎల్లప్పుడూ నివసించేవాడు, ఏకాగ్రత గలవారికి ఎప్పుడూ అభయం ఇచ్చేవాడు అయిన విష్ణువును ధ్యానించేవారు పరమమైన వైష్ణవ సిద్ధిని పొందుతారు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> Those who meditate on Viṣṇu — endless, imperishable, ever dwelling in the heart-lotus, ever granting fearlessness to the concentrated — reach the supreme perfection of Viṣṇu.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 39 — Salutations to Mādhava on the serpent bed</strong>
+        <div class="scripts">
+            <div class="sanskrit">क्षीरसागरतरङ्गशीकरासारतारकितचारुमूर्तये ।<br>
+भोगिभोगशयनीयशायिने माधवाय मधुविद्विषे नमः ॥ ३९॥</div>
+            <div class="telugu">క్షీరసాగరతరంగశీకరాసారతారకితచారుమూర్తయే ।<br>
+భోగిభోగశయనీయశాయినే మాధవాయ మధువిద్విషే నమః ॥ 39 ॥</div>
+        </div>
+        <div class="english">kṣīra-sāgara-taraṅga-śīkarāsāra-tārakita-cāru-mūrtaye |<br>
+bhogi-bhoga-śayanīya-śāyine mādhavāya madhu-vidviṣe namaḥ || 39 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> kṣīra-sāgara-taraṅga-śīkara-āsāra-tārakita-cāru-mūrtaye (whose beautiful form is starred with the spray of the milk ocean's waves), bhogi-bhoga-śayanīya-śāyine (who reclines on the bed of the serpent's coils), mādhavāya (to Mādhava), madhu-vidviṣe (to the foe of Madhu), namaḥ (salutations).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> పాల సముద్రపు అలల తుంపరలతో నక్షత్రాలు పొదిగినట్లు మెరిసే అందమైన రూపం గలవాడు, ఆదిశేషుని పడగల పాన్పుపై పవళించేవాడు, మధు రాక్షసుని శత్రువు అయిన మాధవునికి నమస్కారం.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> Salutations to Mādhava, the foe of Madhu, who reclines on the bed of the serpent's coils, His beautiful form starred with the spray of the milk ocean's waves.</div>
+    </div>
+    <div class="verse-box">
+        <strong>Verse 40 — Composed by King Kulaśekhara</strong>
+        <div class="scripts">
+            <div class="sanskrit">यस्य प्रियौ श्रुतिधरौ कविलोकवीरौ मित्रे द्विजन्मवरपद्मशरावभूताम् ।<br>
+तेनाम्बुजाक्षचरणाम्बुजषट्पदेन राज्ञा कृता कृतिरियं कुलशेखरेण ॥ ४०॥</div>
+            <div class="telugu">యస్య ప్రియౌ శ్రుతిధరౌ కవిలోకవీరౌ మిత్రే ద్విజన్మవరపద్మశరావభూతామ్ ।<br>
+తేనాంబుజాక్షచరణాంబుజషట్పదేన రాజ్ఞా కృతా కృతిరియం కులశేఖరేణ ॥ 40 ॥</div>
+        </div>
+        <div class="english">yasya priyau śruti-dharau kavi-loka-vīrau mitre dvijanma-vara-padma-śarāv abhūtām |<br>
+tenāmbujākṣa-caraṇāmbuja-ṣaṭpadena rājñā kṛtā kṛtir iyaṃ kulaśekhareṇa || 40 ||</div>
+        <div class="word-meaning"><strong>Words:</strong> yasya (whose), priyau (two dear), śruti-dharau (learned in the Vedas), kavi-loka-vīrau (heroes among poets), mitre (friends), dvijanma-vara (excellent brāhmaṇas), padma-śarau (Padma and Śara), abhūtām (were), tena (by that), ambuja-akṣa-caraṇa-ambuja-ṣaṭpadena (bee at the lotus feet of the lotus-eyed Lord), rājñā (king), kṛtā (was made), kṛtiḥ (composition), iyam (this), kulaśekhareṇa (by Kulaśekhara).</div>
+        <div class="telugu-meaning"><strong>తెలుగు భావం:</strong> వేదాలు తెలిసిన, కవులలో వీరులైన, శ్రేష్ఠులైన బ్రాహ్మణులు పద్ముడు, శరుడు అనే ఇద్దరు ఎవరికి ప్రియ మిత్రులో, పద్మనేత్రుని పాదపద్మాలకు తుమ్మెద అయిన ఆ కులశేఖర మహారాజు ఈ కృతిని రచించాడు.</div>
+        <div class="full-meaning"><strong>Meaning:</strong> This work was composed by King Kulaśekhara, a bee at the lotus feet of the lotus-eyed Lord, whose two dear friends were Padma and Śara, excellent brāhmaṇas learned in the Vedas and heroes among poets.</div>
+    </div>
+    <p class="author-note" style="margin-top:40px;">॥ इति कुलशेखरप्रणीता मुकुन्दमाला ॥<br>
+    ॥ ఇతి కులశేఖరప్రణీతా ముకుందమాలా ॥<br>
+    Thus ends the Mukundamālā composed by Kulaśekhara.</p>
+</body>
+</html>
