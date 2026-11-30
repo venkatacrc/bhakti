@@ -54,7 +54,7 @@ def cut(source, iast_lines, deva, n):
     mines = []
     for line in iast_lines:
         # A vowel meeting a vowel across a space (bhṛtya iti) stays two vowels.
-        hiatus = re.sub(r'(?<=[aāiīuūṛeo]) (?=[aāiīuūṛeo])', '\x01', line)
+        hiatus = re.sub(r'(?<=[aāiīuūṛeo]) (?=[aāiīuūṛeo])|(?<=[kgcjṭḍtdpb]) (?=h)', '\x01', line)
         mine = iast_to_deva(re.sub(r"[\s\-|]", '', hiatus)).replace('\x01', '')
         mines.append(deva_to_telugu(mine) if not deva else mine)
     for i, mine in enumerate(mines):
