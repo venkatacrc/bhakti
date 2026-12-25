@@ -1,6 +1,6 @@
 // Network first so a new deck or app version shows up as soon as the phone is online;
 // the cache keeps everything working offline.
-const CACHE = 'sloka-words-7eb42af95c';
+const CACHE = 'sloka-words-5991bbd40d';
 const FILES = [
     './',
     'index.html',
